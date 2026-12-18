@@ -1,0 +1,14 @@
+Protocol,Method,Runs,Median_Strategy_Seconds,Median_Generation_Seconds,Total_Convergence_Warnings
+augment_then_split,constrained_random_interpolation,50,15.4503,0.00854875,0
+augment_then_split,ctgan_exploratory,10,30.1222,5.67797,7
+augment_then_split,empirically_calibrated_noise,50,16.7744,0.00600345,0
+augment_then_split,gan_exploratory,10,26.1373,2.81249,6
+augment_then_split,midpoint_interpolation,50,15.3072,0.0088839,0
+augment_then_split,smogn_sensitivity,50,16.0039,0.0247836,0
+real_only,real_only,50,14.2399,0,0
+split_then_augment,constrained_random_interpolation,50,15.218,0.0180989,0
+split_then_augment,ctgan_exploratory,10,35.2654,11.4737,13
+split_then_augment,empirically_calibrated_noise,50,16.1268,0.0109747,0
+split_then_augment,gan_exploratory,10,23.981,5.34842,2
+split_then_augment,midpoint_interpolation,50,15.0567,0.0175858,0
+split_then_augment,smogn_sensitivity,50,15.9983,0.0442427,0

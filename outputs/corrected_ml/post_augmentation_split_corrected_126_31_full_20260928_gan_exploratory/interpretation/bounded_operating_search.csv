@@ -1,0 +1,11 @@
+Model,Solution,Temperature_C,Feed_Rate_rpm,Pressure_kPa,Predicted_Ammonia_ppm,Prediction_Is_Nonnegative,Domain,Validation_Status
+Random Forest,Minimum model-predicted candidate,40.0,6.0,200.0,0.0024,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Random Forest,Lowest nonnegative model-predicted candidate (not clipped),40.0,6.0,200.0,0.0024,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+K-Nearest Neighbors,Minimum model-predicted candidate,40.0,6.0,200.0,0.0,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+K-Nearest Neighbors,Lowest nonnegative model-predicted candidate (not clipped),40.0,6.0,200.0,0.0,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Decision Tree,Minimum model-predicted candidate,40.0,6.0,200.0,0.0,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Decision Tree,Lowest nonnegative model-predicted candidate (not clipped),40.0,6.0,200.0,0.0,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Support Vector Regression,Minimum model-predicted candidate,42.16,4.0,400.0,0.16573417866760276,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Support Vector Regression,Lowest nonnegative model-predicted candidate (not clipped),42.16,4.0,400.0,0.16573417866760276,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Multi-Layer Perceptron,Minimum model-predicted candidate,40.0,4.0,400.0,-0.035134512655094485,False,observed temperature support and feed-pressure combinations only,Requires physical experimental validation
+Multi-Layer Perceptron,Lowest nonnegative model-predicted candidate (not clipped),40.0,4.0,600.0,0.001424197429238938,True,observed temperature support and feed-pressure combinations only,Requires physical experimental validation

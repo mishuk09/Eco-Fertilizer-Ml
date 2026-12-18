@@ -1,0 +1,10 @@
+Protocol,Method,Convergence_Warnings,generation_seconds,generator_cache,strategy_seconds
+real_only,real_only,0,0,not_applicable,28.2306808
+split_then_augment,midpoint_interpolation,0,0.03704340011,not_applicable|not_applicable,30.0102292
+split_then_augment,constrained_random_interpolation,0,0.04849380022,not_applicable|not_applicable,32.5149347
+split_then_augment,empirically_calibrated_noise,0,0.02839990007,not_applicable|not_applicable,46.7855187
+split_then_augment,smogn_sensitivity,0,0.1053208997,not_applicable|not_applicable,46.1532223
+augment_then_split,midpoint_interpolation,0,0.02973810025,not_applicable,31.2883401
+augment_then_split,constrained_random_interpolation,0,0.03168059979,not_applicable,32.211299
+augment_then_split,empirically_calibrated_noise,0,0.01320020016,not_applicable,46.3975745
+augment_then_split,smogn_sensitivity,0,0.06871000025,not_applicable,48.8311536

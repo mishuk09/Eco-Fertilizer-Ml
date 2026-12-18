@@ -1,0 +1,11 @@
+Model,Metric,This_Run,Published,Match,Required
+Random Forest,Validation_MSE,0.014502906,0.014502906,True,True
+Random Forest,Test_MSE,0.026145453,0.026145453,True,True
+K-Nearest Neighbors,Validation_MSE,0.031804988,0.031804988,True,True
+K-Nearest Neighbors,Test_MSE,0.02268648,0.02268648,True,True
+Decision Tree,Validation_MSE,0.024671274,0.024671274,True,True
+Decision Tree,Test_MSE,0.025783897,0.025783897,True,True
+Support Vector Regression,Validation_MSE,0.020554208,0.020554208,True,True
+Support Vector Regression,Test_MSE,0.020565881,0.020565881,True,True
+Multi-Layer Perceptron,Validation_MSE,0.014133879,0.014133879,True,True
+Multi-Layer Perceptron,Test_MSE,0.018823172,0.018823172,True,True

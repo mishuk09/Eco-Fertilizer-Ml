@@ -1,0 +1,26 @@
+Held_Out_Run,Inner_Validation_Run,Fitting_Runs,Real_Rows,Synthetic_Rows
+R1_6rpm_200kPa,R2_4rpm_400kPa,R3_6rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,100,55
+R1_6rpm_200kPa,R3_6rpm_400kPa,R2_4rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,103,52
+R1_6rpm_200kPa,R4_4rpm_600kPa,R2_4rpm_400kPa|R3_6rpm_400kPa|R5_6rpm_600kPa,99,63
+R1_6rpm_200kPa,R5_6rpm_600kPa,R2_4rpm_400kPa|R3_6rpm_400kPa|R4_4rpm_600kPa,106,58
+R1_6rpm_200kPa,final refit,R2_4rpm_400kPa|R3_6rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,136,76
+R2_4rpm_400kPa,R1_6rpm_200kPa,R3_6rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,100,55
+R2_4rpm_400kPa,R3_6rpm_400kPa,R1_6rpm_200kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,106,51
+R2_4rpm_400kPa,R4_4rpm_600kPa,R1_6rpm_200kPa|R3_6rpm_400kPa|R5_6rpm_600kPa,102,62
+R2_4rpm_400kPa,R5_6rpm_600kPa,R1_6rpm_200kPa|R3_6rpm_400kPa|R4_4rpm_600kPa,109,57
+R2_4rpm_400kPa,final refit,R1_6rpm_200kPa|R3_6rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,139,75
+R3_6rpm_400kPa,R1_6rpm_200kPa,R2_4rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,103,52
+R3_6rpm_400kPa,R2_4rpm_400kPa,R1_6rpm_200kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,106,51
+R3_6rpm_400kPa,R4_4rpm_600kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R5_6rpm_600kPa,105,59
+R3_6rpm_400kPa,R5_6rpm_600kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R4_4rpm_600kPa,112,54
+R3_6rpm_400kPa,final refit,R1_6rpm_200kPa|R2_4rpm_400kPa|R4_4rpm_600kPa|R5_6rpm_600kPa,142,72
+R4_4rpm_600kPa,R1_6rpm_200kPa,R2_4rpm_400kPa|R3_6rpm_400kPa|R5_6rpm_600kPa,99,63
+R4_4rpm_600kPa,R2_4rpm_400kPa,R1_6rpm_200kPa|R3_6rpm_400kPa|R5_6rpm_600kPa,102,62
+R4_4rpm_600kPa,R3_6rpm_400kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R5_6rpm_600kPa,105,59
+R4_4rpm_600kPa,R5_6rpm_600kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R3_6rpm_400kPa,108,65
+R4_4rpm_600kPa,final refit,R1_6rpm_200kPa|R2_4rpm_400kPa|R3_6rpm_400kPa|R5_6rpm_600kPa,138,83
+R5_6rpm_600kPa,R1_6rpm_200kPa,R2_4rpm_400kPa|R3_6rpm_400kPa|R4_4rpm_600kPa,106,58
+R5_6rpm_600kPa,R2_4rpm_400kPa,R1_6rpm_200kPa|R3_6rpm_400kPa|R4_4rpm_600kPa,109,57
+R5_6rpm_600kPa,R3_6rpm_400kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R4_4rpm_600kPa,112,54
+R5_6rpm_600kPa,R4_4rpm_600kPa,R1_6rpm_200kPa|R2_4rpm_400kPa|R3_6rpm_400kPa,108,65
+R5_6rpm_600kPa,final refit,R1_6rpm_200kPa|R2_4rpm_400kPa|R3_6rpm_400kPa|R4_4rpm_600kPa,145,78

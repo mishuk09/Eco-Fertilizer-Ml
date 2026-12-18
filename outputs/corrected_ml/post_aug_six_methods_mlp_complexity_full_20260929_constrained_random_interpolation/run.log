@@ -1,0 +1,27 @@
+2026-09-29 08:19:00,028 | INFO | Run directory: C:\Users\shahr\.codex\.chatgpt-projects\post-augmentation-split-comparison\outputs\corrected_ml\post_aug_six_methods_mlp_complexity_full_20260929_constrained_random_interpolation
+2026-09-29 08:19:00,158 | INFO | Loaded 238 original rows; 175 analysis rows; 161 condition groups
+2026-09-29 08:19:00,158 | WARNING | Strict cleaning removed 63 exact-copy rows; source is unchanged
+2026-09-29 08:19:00,177 | INFO | Primary group split: 157 development rows, 18 locked real test rows
+2026-09-29 08:19:00,177 | WARNING | Sensitivity design: augment 157 real development rows before the 80/20 training-validation split
+2026-09-29 08:19:00,210 | INFO | Post-augmentation validation search: Random Forest
+2026-09-29 08:19:19,710 | INFO | Selected Random Forest setting by validation MSE 0.00741518
+2026-09-29 08:19:20,638 | INFO | Post-augmentation validation search: K-Nearest Neighbors
+2026-09-29 08:19:20,797 | INFO | Selected K-Nearest Neighbors setting by validation MSE 0.00879819
+2026-09-29 08:19:20,814 | INFO | Post-augmentation validation search: Decision Tree
+2026-09-29 08:19:21,078 | INFO | Selected Decision Tree setting by validation MSE 0.01582854
+2026-09-29 08:19:21,092 | INFO | Post-augmentation validation search: Support Vector Regression
+2026-09-29 08:19:21,692 | INFO | Selected Support Vector Regression setting by validation MSE 0.00600898
+2026-09-29 08:19:21,777 | INFO | Post-augmentation validation search: Multi-Layer Perceptron
+2026-09-29 08:19:29,581 | INFO | Selected Multi-Layer Perceptron setting by validation MSE 0.00481943
+2026-09-29 08:19:30,284 | INFO | Permutation importance after final evaluation: Random Forest
+2026-09-29 08:19:39,980 | INFO | Permutation importance after final evaluation: K-Nearest Neighbors
+2026-09-29 08:19:40,197 | INFO | Permutation importance after final evaluation: Decision Tree
+2026-09-29 08:19:40,349 | INFO | Permutation importance after final evaluation: Support Vector Regression
+2026-09-29 08:19:40,559 | INFO | Permutation importance after final evaluation: Multi-Layer Perceptron
+2026-09-29 08:19:41,507 | INFO | Predictive effects and interactions: Random Forest
+2026-09-29 08:20:49,980 | INFO | Predictive effects and interactions: K-Nearest Neighbors
+2026-09-29 08:20:53,160 | INFO | Predictive effects and interactions: Decision Tree
+2026-09-29 08:20:55,657 | INFO | Predictive effects and interactions: Support Vector Regression
+2026-09-29 08:20:59,366 | INFO | Predictive effects and interactions: Multi-Layer Perceptron
+2026-09-29 08:21:06,839 | INFO | Completed successfully
+2026-09-29 08:21:06,840 | INFO | Selected ML model: Multi-Layer Perceptron

@@ -1,0 +1,12 @@
+Item,This_Run,Archived,Match,Required
+LORO MSE Random Forest,0.033206192,0.0332062,True,True
+LORO MSE Decision Tree,0.038803754,0.0388038,True,True
+LORO MSE K-Nearest Neighbors,0.047994893,0.0479949,True,True
+LORO MSE Quadratic RSM (OLS),0.089228725,0.0892287,True,True
+LORO MSE Support Vector Regression,0.13294154,0.132942,True,True
+LORO MSE Multi-Layer Perceptron,1.4388754,1.43888,True,True
+MLP seed 42,1.4388754,1.43888,True,True
+MLP seed 43,0.24839825,0.248398,True,True
+MLP seed 44,0.5613166,0.561317,True,True
+MLP seed 45,0.30627099,0.306271,True,True
+MLP seed 46,0.34578537,0.345785,True,True

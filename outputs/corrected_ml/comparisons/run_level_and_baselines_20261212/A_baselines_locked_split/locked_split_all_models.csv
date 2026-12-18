@@ -1,0 +1,9 @@
+Model,Type,Parameters,Validation_MSE,Validation_R2,Test_N,Test_MSE,Test_RMSE,Test_MAE,Test_R2,Test_Mean_Error,Test_Negative_Predictions
+Random Forest,machine learning,"{""max_depth"": 10, ""max_features"": 1.0, ""min_samples_leaf"": 1, ""n_estimators"": 200}",0.014502906,0.95139397,18,0.026145453,0.16169556,0.13284344,0.93075184,0.010400786,0
+K-Nearest Neighbors,machine learning,"{""n_neighbors"": 3, ""p"": 1, ""weights"": ""distance""}",0.031804988,0.89340659,18,0.02268648,0.15062032,0.13116165,0.93991319,-0.0081384941,0
+Decision Tree,machine learning,"{""max_depth"": 5, ""min_samples_leaf"": 1, ""min_samples_split"": 5}",0.024671274,0.91731501,18,0.025783897,0.16057365,0.13345435,0.93170945,-0.02056274,0
+Support Vector Regression,machine learning,"{""C"": 10.0, ""epsilon"": 0.1, ""gamma"": 1.0}",0.020554208,0.93111323,18,0.020565881,0.14340809,0.13145426,0.94552975,-0.0097988945,0
+Multi-Layer Perceptron,machine learning,"{""alpha"": 0.01, ""hidden_layer_sizes"": [50]}",0.014133879,0.95263075,18,0.018823172,0.13719757,0.1148455,0.95014544,0.03322601,0
+Quadratic RSM (OLS),statistical baseline,design rank 9 of 10 terms,0.13327777,0.5533238,18,0.046363742,0.21532242,0.17740203,0.87720222,-0.00091635972,0
+Linear regression (OLS),statistical baseline,design rank 3 of 3 terms,0.43237671,-0.44909682,18,0.43995951,0.66329444,0.57216228,-0.16526511,0.016933055,0
+Published RSM-PSO [18] (fitted on all 238 rows),"historical, not held out",published coefficients,,,18,0.088274372,0.29711003,0.24916552,0.76619884,-0.03734147,1

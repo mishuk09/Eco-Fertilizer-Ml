@@ -1,0 +1,8 @@
+Strategy,Augmentation_Method,Methodological_Role,Validation_and_Test_Data,Selection_Metric,Test_Used_For_Selection,Methodological_Status
+real_only,none,Primary analysis,Validation and test are original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+midpoint_interpolation,within-stratum-midpoint-interpolation,Principal augmentation analysis,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+constrained_random_interpolation,constrained-random-interpolation,Principal augmentation analysis,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+empirically_calibrated_noise,empirically-calibrated-noise,Secondary control,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+smogn_sensitivity,smogn-sensitivity,Rare-target sensitivity analysis,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+gan_exploratory,gan-exploratory,Exploratory generative analysis,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence
+ctgan_exploratory,ctgan-exploratory,Exploratory generative analysis,Validation is post-augmentation mixed; test is original real only,Validation MSE,False,Sensitivity experiment; not primary evidence

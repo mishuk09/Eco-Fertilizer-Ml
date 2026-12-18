@@ -1,0 +1,234 @@
+{
+  "Random Forest": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__max_depth": 10,
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 200
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 126,
+      "MSE": 0.003400377335977733,
+      "RMSE": 0.05831275448799973,
+      "MAE": 0.04726038359788379,
+      "R2": 0.9921067720689041,
+      "Mean_Error": 0.0003592498110352819,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.014502906016247855,
+      "RMSE": 0.12042801175909139,
+      "MAE": 0.09656386328725049,
+      "R2": 0.9513939712575358,
+      "Mean_Error": -0.019305261136712482,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 157,
+      "MSE": 0.0029641817415382134,
+      "RMSE": 0.05444429944023721,
+      "MAE": 0.04367398093767536,
+      "R2": 0.9929153245960746,
+      "Mean_Error": 0.0010291989503769061,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 15.59000669978559,
+      "training_evaluation_seconds": 3.243643200956285,
+      "validation_evaluation_seconds": 3.01222509983927,
+      "hyperparameter_candidates": 36.0,
+      "selected_validation_prediction_seconds": 0.05265770014375448,
+      "final_refit_fit_seconds": 0.47025800007395446,
+      "test_prediction_seconds": 0.057126100175082684,
+      "model_workflow_seconds": 22.61939200013876
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "K-Nearest Neighbors": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__n_neighbors": 3,
+      "model__p": 1,
+      "model__weights": "distance"
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 126,
+      "MSE": 0.0009126984126984117,
+      "RMSE": 0.030210898905832173,
+      "MAE": 0.010317460317460312,
+      "R2": 0.9978813714208848,
+      "Mean_Error": -1.76225876924628e-18,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.03180498778883514,
+      "RMSE": 0.17833952951837442,
+      "MAE": 0.13869402449646623,
+      "R2": 0.8934065939001514,
+      "Mean_Error": 0.03987903077485111,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 157,
+      "MSE": 0.0008280254777070057,
+      "RMSE": 0.028775431842233155,
+      "MAE": 0.010191082802547768,
+      "R2": 0.9980209406010678,
+      "Mean_Error": -2.1214452699843755e-18,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.061285899952054024,
+      "training_evaluation_seconds": 0.10785680031403899,
+      "validation_evaluation_seconds": 0.10310519952327013,
+      "hyperparameter_candidates": 20.0,
+      "selected_validation_prediction_seconds": 0.005432400153949857,
+      "final_refit_fit_seconds": 0.0051929999608546495,
+      "test_prediction_seconds": 0.001356600085273385,
+      "model_workflow_seconds": 0.33235120004974306
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Decision Tree": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 1,
+      "model__min_samples_split": 5
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 126,
+      "MSE": 0.01878408029878618,
+      "RMSE": 0.13705502653600918,
+      "MAE": 0.10251633986928099,
+      "R2": 0.9563968899258364,
+      "Mean_Error": -7.401486830834377e-17,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.02467127407572769,
+      "RMSE": 0.1570709205286825,
+      "MAE": 0.11288425047438329,
+      "R2": 0.9173150087648242,
+      "Mean_Error": -0.023782416192283384,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 157,
+      "MSE": 0.018575548301662945,
+      "RMSE": 0.13629214321325697,
+      "MAE": 0.10165426929758137,
+      "R2": 0.9556026783638008,
+      "Mean_Error": -1.2304382565909378e-16,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.10851050051860511,
+      "training_evaluation_seconds": 0.18235749984160066,
+      "validation_evaluation_seconds": 0.18404199997894466,
+      "hyperparameter_candidates": 36.0,
+      "selected_validation_prediction_seconds": 0.001312500098720193,
+      "final_refit_fit_seconds": 0.0026857999619096518,
+      "test_prediction_seconds": 0.0009796000085771084,
+      "model_workflow_seconds": 0.5404510002117604
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Support Vector Regression": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": 1.0
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 126,
+      "MSE": 0.008752439541938526,
+      "RMSE": 0.09355447366074231,
+      "MAE": 0.07539738464248678,
+      "R2": 0.979683137066377,
+      "Mean_Error": -0.005072486884604873,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.020554207606683403,
+      "RMSE": 0.14336738683076916,
+      "MAE": 0.11402489108672656,
+      "R2": 0.9311132262327448,
+      "Mean_Error": -0.004525095306059465,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 157,
+      "MSE": 0.00963883527068763,
+      "RMSE": 0.09817757009973119,
+      "MAE": 0.07937066875080757,
+      "R2": 0.9769622698204419,
+      "Mean_Error": -0.006160894549320463,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.26423459965735674,
+      "training_evaluation_seconds": 0.2836230997927487,
+      "validation_evaluation_seconds": 0.24287969898432493,
+      "hyperparameter_candidates": 48.0,
+      "selected_validation_prediction_seconds": 0.0021692002192139626,
+      "final_refit_fit_seconds": 0.0053397000301629305,
+      "test_prediction_seconds": 0.0017903000116348267,
+      "model_workflow_seconds": 0.8758157999254763
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Multi-Layer Perceptron": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__alpha": 0.01,
+      "model__hidden_layer_sizes": [
+        50
+      ]
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 126,
+      "MSE": 0.003335550247252039,
+      "RMSE": 0.057754222765543636,
+      "MAE": 0.044627152747520805,
+      "R2": 0.9922572538939672,
+      "Mean_Error": -0.000171147903691872,
+      "Negative_Predictions": 1
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.014133878680782065,
+      "RMSE": 0.11888599026286514,
+      "MAE": 0.09805808233138791,
+      "R2": 0.9526307546480032,
+      "Mean_Error": -0.013512142688268131,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 157,
+      "MSE": 0.003678926388105983,
+      "RMSE": 0.06065415392292586,
+      "MAE": 0.045525261615755916,
+      "R2": 0.9912070171240103,
+      "Mean_Error": -5.322857270797234e-05,
+      "Negative_Predictions": 1
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 8.609592700377107,
+      "training_evaluation_seconds": 0.04284650017507374,
+      "validation_evaluation_seconds": 0.035689600044861436,
+      "hyperparameter_candidates": 9.0,
+      "selected_validation_prediction_seconds": 0.001884200144559145,
+      "final_refit_fit_seconds": 0.730043200077489,
+      "test_prediction_seconds": 0.0009910999797284603,
+      "model_workflow_seconds": 9.452868500025943
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  }
+}

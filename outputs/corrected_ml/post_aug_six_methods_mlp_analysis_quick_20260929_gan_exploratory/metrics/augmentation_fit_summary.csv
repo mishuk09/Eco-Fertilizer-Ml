@@ -1,0 +1,6 @@
+Model,Training_Strategy,Real_Development_Rows_Augmented,Synthetic_Rows_Generated_Before_Split,PostAug_Training_Rows,PostAug_Validation_Rows,Validation_Contains_Synthetic,Test_Rows_Real
+Random Forest,gan-exploratory,157,157,251,63,True,18
+K-Nearest Neighbors,gan-exploratory,157,157,251,63,True,18
+Decision Tree,gan-exploratory,157,157,251,63,True,18
+Support Vector Regression,gan-exploratory,157,157,251,63,True,18
+Multi-Layer Perceptron,gan-exploratory,157,157,251,63,True,18

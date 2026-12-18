@@ -1,0 +1,12 @@
+sources/*.xls
+sources/*.xlsx
+sources/*.csv
+outputs/**/data/processed_data.csv
+outputs/**/data/duplicate_rows.csv
+outputs/**/data/post_augmentation_split_assignments.csv
+outputs/**/data/synthetic_*provenance.csv
+outputs/**/predictions/
+outputs/**/models/
+outputs/**/*predictions*.csv
+__pycache__/
+*.pyc

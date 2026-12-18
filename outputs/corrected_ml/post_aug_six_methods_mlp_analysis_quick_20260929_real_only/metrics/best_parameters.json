@@ -1,0 +1,94 @@
+{
+  "Random Forest": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__max_depth": 8,
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 300
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.014355847345242178,
+      "RMSE": 0.1198158893688236,
+      "MAE": 0.09635438902300743,
+      "R2": 0.9518868337212187,
+      "Mean_Error": -0.019943639855806945,
+      "Negative_Predictions": 0
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "K-Nearest Neighbors": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__n_neighbors": 3,
+      "model__p": 2,
+      "model__weights": "distance"
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.03180498778883514,
+      "RMSE": 0.17833952951837442,
+      "MAE": 0.13869402449646623,
+      "R2": 0.8934065939001514,
+      "Mean_Error": 0.03987903077485111,
+      "Negative_Predictions": 0
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Decision Tree": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__max_depth": 5,
+      "model__min_samples_leaf": 1,
+      "model__min_samples_split": 5
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.02467127407572769,
+      "RMSE": 0.1570709205286825,
+      "MAE": 0.11288425047438329,
+      "R2": 0.9173150087648242,
+      "Mean_Error": -0.023782416192283384,
+      "Negative_Predictions": 0
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Support Vector Regression": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__C": 10.0,
+      "model__epsilon": 0.1,
+      "model__gamma": "scale"
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.024243003924599535,
+      "RMSE": 0.15570165035926734,
+      "MAE": 0.12002877259605578,
+      "R2": 0.9187503425697839,
+      "Mean_Error": 0.05260907610080391,
+      "Negative_Predictions": 0
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  },
+  "Multi-Layer Perceptron": {
+    "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+    "selected_parameters": {
+      "model__alpha": 0.001,
+      "model__hidden_layer_sizes": [
+        50
+      ]
+    },
+    "selected_validation_metrics": {
+      "N": 31,
+      "MSE": 0.01919635978924884,
+      "RMSE": 0.13855092850374132,
+      "MAE": 0.1103871030443525,
+      "R2": 0.9356640100527721,
+      "Mean_Error": -0.029233924907122618,
+      "Negative_Predictions": 0
+    },
+    "warning": "No augmentation contamination; operating groups are disjoint."
+  }
+}

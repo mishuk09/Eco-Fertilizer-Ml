@@ -1,0 +1,5 @@
+Strategy,Real_only_test_MSE,Augmented_test_MSE,Mean_SE_difference_aug_minus_real,Bootstrap95_low,Bootstrap95_high,N_test,N_groups,N_augmented_lower_error,Sign_test_p,Wilcoxon_p
+Midpoint interpolation,0.0188232,0.0173289,-0.0014943,-0.00563242,0.00230572,18,16,10,0.814529,0.550873
+Constrained random interpolation,0.0188232,0.01781,-0.00101314,-0.00471235,0.00229559,18,16,9,1,0.932281
+Empirically calibrated noise,0.0188232,0.0173257,-0.00149749,-0.00875104,0.0071534,18,16,9,1,0.865044
+SMOGN-style,0.0188232,0.0171211,-0.00170206,-0.0079357,0.00476212,18,16,8,0.814529,0.932281

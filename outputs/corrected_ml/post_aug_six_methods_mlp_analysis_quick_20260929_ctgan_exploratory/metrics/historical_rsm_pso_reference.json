@@ -1,0 +1,13 @@
+{
+  "comparison_stage": "After evaluation of all five machine-learning models",
+  "selected_ml_model": "K-Nearest Neighbors",
+  "selected_ml_holdout_mse": 0.18178316918420806,
+  "published_method": "RSM-PSO ammonia-emission model",
+  "published_best_mse": 0.09727,
+  "published_result_context": "Best MSE reported from 30 PSO runs using the complete 238-observation experimental dataset; rounded to 0.0973 in the paper's results table.",
+  "citation": "Mohamad, N., Ab. Aziz, N. A., Ghazali, A. K., & Salleh, M. R. (2024). Improving ammonia emission model of urea fertilizer fluidized bed granulation system using particle swarm optimization for sustainable fertilizer manufacturing practice. Processes, 12(5), 1025. https://doi.org/10.3390/pr12051025",
+  "implemented_or_refitted_in_current_study": false,
+  "used_for_ml_model_selection": false,
+  "directly_comparable_generalisation_estimate": false,
+  "comparison_interpretation": "Descriptive historical reference only. The published full-dataset best-run MSE and the current independent-holdout MSE use different evaluation designs; no percentage improvement or generalisation-superiority claim is calculated."
+}

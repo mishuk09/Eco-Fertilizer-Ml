@@ -1,0 +1,8 @@
+Strategy,Selection_Synthetic_Rows,FinalRefit_Synthetic_Rows
+real_only_check,0,0
+midpoint_interpolation,61,84
+constrained_random_interpolation,61,84
+empirically_calibrated_noise,126,157
+smogn_sensitivity,126,157
+gan_exploratory,126,157
+ctgan_exploratory,126,157

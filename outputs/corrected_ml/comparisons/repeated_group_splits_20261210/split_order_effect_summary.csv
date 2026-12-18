@@ -1,0 +1,7 @@
+Method,Repetitions,Share_Validation_Gain_Larger_Under_Augment_Then_Split,Median_Validation_Change_augment_then_split,Median_Validation_Change_split_then_augment
+constrained_random_interpolation,50,0.98,-57.1665,3.85789
+ctgan_exploratory,10,0,3370.22,566.211
+empirically_calibrated_noise,50,0.7,-7.7358,16.2399
+gan_exploratory,10,0.1,2118.59,685.974
+midpoint_interpolation,50,0.98,-58.8538,2.61674
+smogn_sensitivity,50,0.96,-56.1683,7.5168

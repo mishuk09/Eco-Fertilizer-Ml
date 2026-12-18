@@ -1,0 +1,33 @@
+Strategy,Model,N,LORO_MSE,LORO_RMSE,LORO_MAE,LORO_R2,Run_MSE_Min,Run_MSE_Max,Negative_Predictions,Candidates,Convergence_Warnings,Seconds,Selected_Models
+real_only,Random Forest,175,0.033206192,0.18222566,0.15025709,0.91982981,0.023808146,0.036941863,0,36,0,430.3,
+real_only,K-Nearest Neighbors,175,0.047994893,0.21907737,0.18298933,0.88412523,0.037832503,0.051618089,0,20,0,2.9,
+real_only,Decision Tree,175,0.038803754,0.19698669,0.15482721,0.90631553,0.028112401,0.053484848,0,36,0,3.5,
+real_only,Support Vector Regression,175,0.13294154,0.36461149,0.28851014,0.67903731,0.046140389,0.37312207,2,48,0,7.9,
+real_only,Multi-Layer Perceptron,175,1.4388754,1.1995313,0.81652031,-2.4738977,0.066621193,5.4489856,6,9,0,148.8,
+real_only,Quadratic RSM (OLS),175,0.089228725,0.29871178,0.23064435,0.7845738,0.068604242,0.12876285,4,1,0,0.3,
+real_only,Linear regression (OLS),175,0.41002959,0.64033553,0.54401609,0.01005962,0.31010516,0.48952669,0,1,0,0.2,
+real_only,Selected (per fold),175,0.033206192,0.18222566,0.15025709,0.91982981,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest
+split_then_augment:constrained_random_interpolation,Random Forest,175,0.033523166,0.18309332,0.14853362,0.91906454,0.022042638,0.038539974,0,36,0,372.8,
+split_then_augment:constrained_random_interpolation,K-Nearest Neighbors,175,0.049735041,0.22301354,0.18425856,0.87992397,0.041034116,0.057549419,0,20,0,2.4,
+split_then_augment:constrained_random_interpolation,Decision Tree,175,0.037904527,0.19469085,0.155492,0.90848655,0.029791186,0.043886878,0,36,0,3.5,
+split_then_augment:constrained_random_interpolation,Support Vector Regression,175,0.35027967,0.5918443,0.43852622,0.15431471,0.063743112,1.2431504,1,48,0,9.1,
+split_then_augment:constrained_random_interpolation,Multi-Layer Perceptron,175,0.85102114,0.92250807,0.69579229,-1.0546327,0.066182631,2.3124511,9,9,0,130.1,
+split_then_augment:constrained_random_interpolation,Selected (per fold),175,0.033523166,0.18309332,0.14853362,0.91906454,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest
+split_then_augment:empirically_calibrated_noise,Random Forest,175,0.035235616,0.18771152,0.15435309,0.91493014,0.023651526,0.041935325,0,36,0,351.8,
+split_then_augment:empirically_calibrated_noise,K-Nearest Neighbors,175,0.050058491,0.22373755,0.18693095,0.87914306,0.04299886,0.060724292,0,20,0,3.3,
+split_then_augment:empirically_calibrated_noise,Decision Tree,175,0.043396491,0.20831824,0.16715683,0.89522722,0.034880322,0.059130595,0,36,0,4.3,
+split_then_augment:empirically_calibrated_noise,Support Vector Regression,175,0.12163551,0.34876283,0.28737989,0.70633362,0.066684148,0.22746944,2,48,0,12.1,
+split_then_augment:empirically_calibrated_noise,Multi-Layer Perceptron,175,2.0948094,1.4473456,1.0572205,-4.0575287,0.12908809,7.1402378,13,9,0,198.5,
+split_then_augment:empirically_calibrated_noise,Selected (per fold),175,0.035235616,0.18771152,0.15435309,0.91493014,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest
+split_then_augment:midpoint_interpolation,Random Forest,175,0.035931253,0.18955541,0.15515451,0.91325065,0.022402046,0.049274274,0,36,0,383.8,
+split_then_augment:midpoint_interpolation,K-Nearest Neighbors,175,0.054908319,0.23432524,0.19005346,0.86743405,0.049526757,0.060347788,0,20,0,3.3,
+split_then_augment:midpoint_interpolation,Decision Tree,175,0.037178956,0.19281845,0.15598107,0.91023831,0.029352816,0.041482442,0,36,0,2.9,
+split_then_augment:midpoint_interpolation,Support Vector Regression,175,0.33129879,0.57558561,0.43013803,0.20014052,0.06383348,1.1575123,1,48,0,4.4,
+split_then_augment:midpoint_interpolation,Multi-Layer Perceptron,175,1.0649519,1.0319651,0.7648795,-1.5711289,0.040823559,3.4057975,10,9,0,131.3,
+split_then_augment:midpoint_interpolation,Selected (per fold),175,0.035931253,0.18955541,0.15515451,0.91325065,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest
+split_then_augment:smogn_sensitivity,Random Forest,175,0.033715535,0.1836179,0.14696511,0.9186001,0.022457833,0.039802685,0,36,0,458.2,
+split_then_augment:smogn_sensitivity,K-Nearest Neighbors,175,0.061629214,0.24825232,0.20417146,0.85120769,0.041869932,0.089039408,0,20,0,2.4,
+split_then_augment:smogn_sensitivity,Decision Tree,175,0.033612563,0.18333729,0.14391615,0.9188487,0.030789681,0.036551889,0,36,0,3.1,
+split_then_augment:smogn_sensitivity,Support Vector Regression,175,0.12010033,0.34655495,0.27837429,0.71004002,0.0477645,0.3234595,6,48,0,10.8,
+split_then_augment:smogn_sensitivity,Multi-Layer Perceptron,175,0.19694197,0.44378144,0.35874368,0.52452015,0.03090327,0.27238867,5,9,0,277.3,
+split_then_augment:smogn_sensitivity,Selected (per fold),175,0.033715535,0.1836179,0.14696511,0.9186001,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest

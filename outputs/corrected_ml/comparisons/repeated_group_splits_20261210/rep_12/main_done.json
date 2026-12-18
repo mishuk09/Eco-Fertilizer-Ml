@@ -1,0 +1,10 @@
+{
+  "repetition": 12,
+  "seconds": 134.888580000028,
+  "split_seed": 20261222,
+  "validation_seed": 20262222,
+  "python": "3.14.6",
+  "scikit-learn": "1.9.0",
+  "numpy": "2.5.1",
+  "pandas": "2.3.3"
+}

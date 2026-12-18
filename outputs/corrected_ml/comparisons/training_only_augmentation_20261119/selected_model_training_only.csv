@@ -1,0 +1,6 @@
+Strategy,Model,Parameters,Training_Real_Rows,Training_Synthetic_Rows,Validation_Real_Rows,Validation_Synthetic_Rows,FinalRefit_Real_Rows,FinalRefit_Synthetic_Rows,Validation_MSE,Validation_RMSE,Validation_MAE,Validation_R2,Test_N,Test_MSE,Test_RMSE,Test_MAE,Test_R2
+constrained_random_interpolation,Multi-Layer Perceptron,"{""model__alpha"": 0.001, ""model__hidden_layer_sizes"": [50, 50]}",126,61,31,0,157,84,0.0135326,0.11633,0.0901503,0.954646,18,0.017257,0.131366,0.107782,0.954293
+empirically_calibrated_noise,Random Forest,"{""model__max_depth"": 10, ""model__max_features"": 1.0, ""model__min_samples_leaf"": 1, ""model__n_estimators"": 200}",126,126,31,0,157,157,0.0158155,0.12576,0.0985243,0.946995,18,0.027824,0.166805,0.136988,0.926306
+midpoint_interpolation,Multi-Layer Perceptron,"{""model__alpha"": 0.01, ""model__hidden_layer_sizes"": [50, 50]}",126,61,31,0,157,84,0.0133906,0.115718,0.0923687,0.955122,18,0.0165477,0.128638,0.107107,0.956172
+real_only_check,Multi-Layer Perceptron,"{""model__alpha"": 0.01, ""model__hidden_layer_sizes"": [50]}",126,0,31,0,157,0,0.0141339,0.118886,0.0980581,0.952631,18,0.0188232,0.137198,0.114845,0.950145
+smogn_sensitivity,Multi-Layer Perceptron,"{""model__alpha"": 0.001, ""model__hidden_layer_sizes"": [50, 50]}",126,126,31,0,157,157,0.0134426,0.115942,0.093388,0.954948,18,0.0159901,0.126452,0.10721,0.957649

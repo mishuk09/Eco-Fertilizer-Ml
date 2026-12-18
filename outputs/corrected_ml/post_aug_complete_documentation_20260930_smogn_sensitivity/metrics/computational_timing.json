@@ -1,0 +1,10 @@
+{
+  "data_loading_grouping_cleaning_seconds": 0.051548799965530634,
+  "augmentation_generation_seconds": 0.02881129994057119,
+  "model_training_tuning_and_evaluation_seconds": 21.18025239999406,
+  "interpretation_and_explanatory_analysis_seconds": 55.899908900028095,
+  "output_serialization_and_figure_generation_seconds": 1.9992269000504166,
+  "total_pipeline_seconds": 79.13952059997246,
+  "timing_method": "time.perf_counter wall-clock elapsed seconds",
+  "cache_warning": "GAN or CTGAN generation time may represent cache retrieval when the augmentation cache status is disk_hit."
+}

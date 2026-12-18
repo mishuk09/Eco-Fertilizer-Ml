@@ -1,0 +1,36 @@
+Strategy,Model,Held_Out_Run,Refit_Real_Rows,Refit_Synthetic_Rows,Held_Out_Rows,Selected_Parameters,Inner_LORO_MSE,Held_Out_MSE,Held_Out_RMSE,Held_Out_MAE,Held_Out_R2
+real_only,Random Forest,R1_6rpm_200kPa,136,0,39,"{""n_estimators"": 200, ""max_depth"": null, ""min_samples_leaf"": 4, ""max_features"": 1.0}",0.032081559,0.03512916,0.18742775,0.15650016,0.90170091
+real_only,Random Forest,R2_4rpm_400kPa,139,0,36,"{""n_estimators"": 200, ""max_depth"": 10, ""min_samples_leaf"": 4, ""max_features"": 1.0}",0.04263674,0.023808146,0.15429889,0.12818222,0.94225628
+real_only,Random Forest,R3_6rpm_400kPa,142,0,33,"{""n_estimators"": 200, ""max_depth"": 10, ""min_samples_leaf"": 1, ""max_features"": 1.0}",0.027607274,0.036941863,0.19220266,0.15708651,0.9231818
+real_only,Random Forest,R4_4rpm_600kPa,138,0,37,"{""n_estimators"": 200, ""max_depth"": 10, ""min_samples_leaf"": 4, ""max_features"": 1.0}",0.030319291,0.036872464,0.19202204,0.15977629,0.91350513
+real_only,Random Forest,R5_6rpm_600kPa,145,0,30,"{""n_estimators"": 200, ""max_depth"": null, ""min_samples_leaf"": 4, ""max_features"": 1.0}",0.037017255,0.033353013,0.18262807,0.14937821,0.91358328
+real_only,K-Nearest Neighbors,R1_6rpm_200kPa,136,0,39,"{""n_neighbors"": 5, ""weights"": ""distance"", ""p"": 1}",0.036341022,0.051618089,0.22719615,0.19313331,0.85556128
+real_only,K-Nearest Neighbors,R2_4rpm_400kPa,139,0,36,"{""n_neighbors"": 5, ""weights"": ""distance"", ""p"": 1}",0.048395661,0.049757232,0.22306329,0.18029468,0.87931997
+real_only,K-Nearest Neighbors,R3_6rpm_400kPa,142,0,33,"{""n_neighbors"": 5, ""weights"": ""distance"", ""p"": 1}",0.040356001,0.050556304,0.22484729,0.19269904,0.89487146
+real_only,K-Nearest Neighbors,R4_4rpm_600kPa,138,0,37,"{""n_neighbors"": 5, ""weights"": ""distance"", ""p"": 2}",0.045245616,0.037832503,0.19450579,0.16423224,0.91125309
+real_only,K-Nearest Neighbors,R5_6rpm_600kPa,145,0,30,"{""n_neighbors"": 3, ""weights"": ""distance"", ""p"": 2}",0.05208946,0.050885995,0.22557924,0.18548881,0.86815582
+real_only,Decision Tree,R1_6rpm_200kPa,136,0,39,"{""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 4}",0.033893193,0.037759349,0.19431765,0.15887668,0.89434107
+real_only,Decision Tree,R2_4rpm_400kPa,139,0,36,"{""max_depth"": null, ""min_samples_split"": 10, ""min_samples_leaf"": 1}",0.047536844,0.028112401,0.16766753,0.1325959,0.93181684
+real_only,Decision Tree,R3_6rpm_400kPa,142,0,33,"{""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 1}",0.034788732,0.053484848,0.23126791,0.17575758,0.88878175
+real_only,Decision Tree,R4_4rpm_600kPa,138,0,37,"{""max_depth"": null, ""min_samples_split"": 10, ""min_samples_leaf"": 2}",0.031702541,0.03712902,0.19268892,0.15653475,0.91290331
+real_only,Decision Tree,R5_6rpm_600kPa,145,0,30,"{""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 2}",0.042337165,0.038907407,0.19724961,0.15111111,0.899192
+real_only,Support Vector Regression,R1_6rpm_200kPa,136,0,39,"{""C"": 100.0, ""gamma"": 0.1, ""epsilon"": 0.2}",0.071247591,0.37312207,0.61083719,0.54841637,-0.044077333
+real_only,Support Vector Regression,R2_4rpm_400kPa,139,0,36,"{""C"": 100.0, ""gamma"": 0.1, ""epsilon"": 0.2}",0.11116725,0.046140389,0.21480314,0.17391547,0.88809218
+real_only,Support Vector Regression,R3_6rpm_400kPa,142,0,33,"{""C"": 100.0, ""gamma"": 0.1, ""epsilon"": 0.2}",0.07064537,0.077056239,0.27759006,0.24231905,0.83976657
+real_only,Support Vector Regression,R4_4rpm_600kPa,138,0,37,"{""C"": 100.0, ""gamma"": 0.1, ""epsilon"": 0.2}",0.16610679,0.07525574,0.2743278,0.23351239,0.82346623
+real_only,Support Vector Regression,R5_6rpm_600kPa,145,0,30,"{""C"": 100.0, ""gamma"": 0.1, ""epsilon"": 0.2}",0.1355568,0.057487887,0.23976632,0.20678643,0.8510505
+real_only,Multi-Layer Perceptron,R1_6rpm_200kPa,136,0,39,"{""hidden_layer_sizes"": [50], ""alpha"": 0.01}",0.37842313,5.4489856,2.3343062,2.2962425,-14.247456
+real_only,Multi-Layer Perceptron,R2_4rpm_400kPa,139,0,36,"{""hidden_layer_sizes"": [50, 50], ""alpha"": 0.01}",0.064307739,0.069195914,0.26305116,0.21443683,0.83217385
+real_only,Multi-Layer Perceptron,R3_6rpm_400kPa,142,0,33,"{""hidden_layer_sizes"": [50], ""alpha"": 0.01}",0.29841099,0.066621193,0.25811081,0.23586187,0.86146557
+real_only,Multi-Layer Perceptron,R4_4rpm_600kPa,138,0,37,"{""hidden_layer_sizes"": [50], ""alpha"": 0.01}",0.43099893,0.26434115,0.51414117,0.47177219,0.37991256
+real_only,Multi-Layer Perceptron,R5_6rpm_600kPa,145,0,30,"{""hidden_layer_sizes"": [100], ""alpha"": 0.001}",0.59039371,0.82741927,0.9096259,0.67929524,-1.1438201
+real_only,Quadratic RSM (OLS),R1_6rpm_200kPa,136,0,39,{},0.089151266,0.081134776,0.28484167,0.19678938,0.77296712
+real_only,Quadratic RSM (OLS),R2_4rpm_400kPa,139,0,36,{},0.11128548,0.068604242,0.26192411,0.20102941,0.83360888
+real_only,Quadratic RSM (OLS),R3_6rpm_400kPa,142,0,33,{},0.059580361,0.12876285,0.35883541,0.30876579,0.73224605
+real_only,Quadratic RSM (OLS),R4_4rpm_600kPa,138,0,37,{},0.096277904,0.072697053,0.26962391,0.22438391,0.82946836
+real_only,Quadratic RSM (OLS),R5_6rpm_600kPa,145,0,30,{},0.084211344,0.10140176,0.31843644,0.23198139,0.73727088
+real_only,Linear regression (OLS),R1_6rpm_200kPa,136,0,39,{},0.46359342,0.31010516,0.55687087,0.47209531,0.13225779
+real_only,Linear regression (OLS),R2_4rpm_400kPa,139,0,36,{},0.41491063,0.40914933,0.63964782,0.53870476,0.0076587847
+real_only,Linear regression (OLS),R3_6rpm_400kPa,142,0,33,{},0.41804877,0.48952669,0.69966184,0.61872106,-0.01793884
+real_only,Linear regression (OLS),R4_4rpm_600kPa,138,0,37,{},0.40286529,0.44117419,0.66420944,0.5731533,-0.034899692
+real_only,Linear regression (OLS),R5_6rpm_600kPa,145,0,30,{},0.40317002,0.41512916,0.64430518,0.52577533,-0.075587999

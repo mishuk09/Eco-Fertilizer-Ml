@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "method": "within-stratum-midpoint-interpolation",
+  "synthetic_rows_generated": 84,
+  "training_data_origin": "Post-augmentation mixture of original and synthetic rows",
+  "validation_data_origin": "Mixed original and synthetic",
+  "test_data_origin": "Original real only",
+  "status": "Post-augmentation-split methodological sensitivity branch",
+  "split_order": "locked real test first; augmentation second; training-validation split third",
+  "real_development_rows_augmented": 157,
+  "augmentation_generation_seconds": 0.022990799974650145,
+  "augmentation_generation_cache_status": "not_applicable",
+  "augmentation_input_rows": 157,
+  "augmentation_predictor_features": 3,
+  "augmentation_joint_dimensions_including_target": 4,
+  "post_augmentation_pool_rows": 241,
+  "post_augmentation_training_rows": 192,
+  "post_augmentation_validation_rows": 49,
+  "test_rows": 18,
+  "scientific_status": "Methodological sensitivity experiment; not primary evidence"
+}

@@ -1,0 +1,36 @@
+{
+  "selected_ml_model": "Support Vector Regression",
+  "selection_basis": "lowest MSE on strategy-specific post-augmentation validation partition",
+  "test_used_for_selection": false,
+  "validation_independence_warning": "Augmentation was fitted before validation splitting; the validation metric is potentially contaminated.",
+  "selected_validation_metrics": {
+    "N": 63,
+    "MSE": 0.27646496462277853,
+    "RMSE": 0.5257993577618544,
+    "MAE": 0.38457580406005487,
+    "R2": 0.519166267487263,
+    "Mean_Error": -0.026980353933635803,
+    "Negative_Predictions": 1,
+    "RealOnly_N": 35,
+    "RealOnly_MSE": 0.12201698955636027,
+    "RealOnly_RMSE": 0.3493093035639908,
+    "RealOnly_MAE": 0.2866290044430776,
+    "RealOnly_R2": 0.7102492687811783,
+    "SyntheticOnly_N": 28,
+    "SyntheticOnly_MSE": 0.46952493345580143,
+    "SyntheticOnly_RMSE": 0.6852188945554563,
+    "SyntheticOnly_MAE": 0.5070093035812764,
+    "SyntheticOnly_R2": 0.17996580598636847,
+    "Data_Origin": "Mixed original and synthetic"
+  },
+  "selected_test_metrics": {
+    "N": 18,
+    "MSE": 0.07220433544659419,
+    "RMSE": 0.2687086441605372,
+    "MAE": 0.2192469695123608,
+    "R2": 0.8087615083405827,
+    "Mean_Error": -0.04890433464594563,
+    "Negative_Predictions": 0,
+    "Data_Origin": "Original real only"
+  }
+}

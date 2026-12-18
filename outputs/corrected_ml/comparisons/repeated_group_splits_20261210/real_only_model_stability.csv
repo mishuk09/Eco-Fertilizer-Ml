@@ -1,0 +1,6 @@
+Model,Repetitions,Test_MSE_median,Test_MSE_p5,Test_MSE_p95,Share_Lowest_Test_MSE,Mean_Test_Rank,Share_Selected_By_Validation
+Decision Tree,50,0.0292978,0.0142716,0.050561,0.02,3.96,0
+K-Nearest Neighbors,50,0.0259951,0.0135534,0.0599571,0,4.08,0
+Multi-Layer Perceptron,50,0.0121508,0.0053368,0.0290789,0.74,1.4,0.9
+Random Forest,50,0.0188582,0.00870296,0.0391959,0.18,2.44,0.04
+Support Vector Regression,50,0.0227571,0.00882928,0.0436924,0.06,3.12,0.06

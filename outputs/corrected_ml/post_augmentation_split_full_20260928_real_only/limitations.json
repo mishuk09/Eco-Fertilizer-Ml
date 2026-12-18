@@ -1,0 +1,61 @@
+{
+  "limitations": [
+    {
+      "code": "RUN_ID_NOT_VERIFIED",
+      "severity": "Major",
+      "message": "Experimental Run_ID is not verified; identical operating-condition groups are used. Generalisation to independent experimental runs is not established.",
+      "active": true
+    },
+    {
+      "code": "SMALL_EXPERIMENTAL_DATASET",
+      "severity": "Major",
+      "message": "The source contains 238 observations; strict exact-record cleaning retains 175 real observations for analysis.",
+      "active": true
+    },
+    {
+      "code": "RESTRICTED_FACTOR_LEVELS",
+      "severity": "Major",
+      "message": "Feed rate has two observed levels and pressure has three; interpretation is limited to the recorded operating support.",
+      "active": true
+    },
+    {
+      "code": "POST_AUGMENTATION_VALIDATION_SPLIT",
+      "severity": "Critical",
+      "message": "In this sensitivity experiment, augmentation is fitted to all real development observations before a shuffled 80/20 row split. Synthetic validation observations and their real parents may cross the split, so validation performance is not an independent generalisation estimate.",
+      "active": true
+    },
+    {
+      "code": "STRICT_EXACT_DEDUPLICATION",
+      "severity": "Information",
+      "message": "Supervisor-approved strict automatic deduplication removes subsequent copies matching temperature, feed rate, pressure and measured ammonia.",
+      "active": true
+    },
+    {
+      "code": "NO_EXTERNAL_VALIDATION",
+      "severity": "Major",
+      "message": "No independent external experimental dataset is available.",
+      "active": true
+    },
+    {
+      "code": "PREDICTIVE_NOT_CAUSAL",
+      "severity": "Major",
+      "message": "Parameter importance describes predictive association, not causation.",
+      "active": true
+    },
+    {
+      "code": "PUBLISHED_RSM_PSO_MSE_CONTEXT_ONLY",
+      "severity": "Major",
+      "message": "The published best RSM-PSO MSE was obtained from the complete 238-observation experiment and selected from 30 PSO runs. It is retained only as a historical, non-generalisation reference.",
+      "active": true
+    },
+    {
+      "code": "AUGMENTATION_DISABLED",
+      "severity": "Information",
+      "message": "The primary analysis uses original real observations only.",
+      "active": true
+    }
+  ],
+  "full_run_gate_passed": true,
+  "publication_readiness": "Requires researcher and supervisor review",
+  "publication_gate": "The pressure unit must be confirmed. The documented grouping basis and its limitations must be retained in every thesis or publication report."
+}

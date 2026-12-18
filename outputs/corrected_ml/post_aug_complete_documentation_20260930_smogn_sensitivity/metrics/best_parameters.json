@@ -1,0 +1,234 @@
+{
+  "Random Forest": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__max_depth": null,
+      "model__max_features": 1.0,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 500
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 251,
+      "MSE": 0.0015680592815841342,
+      "RMSE": 0.039598728282409956,
+      "MAE": 0.026394467471807462,
+      "R2": 0.9979609997337132,
+      "Mean_Error": 0.0010767232533368685,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.008014964907736302,
+      "RMSE": 0.08952633639179201,
+      "MAE": 0.06470014923602234,
+      "R2": 0.988369531015484,
+      "Mean_Error": -0.03303384102758292,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 314,
+      "MSE": 0.0015180753458741384,
+      "RMSE": 0.03896248639235102,
+      "MAE": 0.026333462261823093,
+      "R2": 0.997999906062696,
+      "Mean_Error": 0.000996849732696441,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 9.23750500031747,
+      "training_evaluation_seconds": 1.8280381001532078,
+      "validation_evaluation_seconds": 1.7718334991950542,
+      "hyperparameter_candidates": 36.0,
+      "selected_validation_prediction_seconds": 0.07829559990204871,
+      "final_refit_fit_seconds": 0.4615807000081986,
+      "test_prediction_seconds": 0.06530170002952218,
+      "model_workflow_seconds": 13.65149059984833
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "K-Nearest Neighbors": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__n_neighbors": 5,
+      "model__p": 2,
+      "model__weights": "distance"
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 251,
+      "MSE": 0.00016874004542986293,
+      "RMSE": 0.01298999789953266,
+      "MAE": 0.0027535983362560403,
+      "R2": 0.999780581638969,
+      "Mean_Error": 8.264620991044567e-05,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.014041257262559767,
+      "RMSE": 0.11849581116039405,
+      "MAE": 0.08757677633802854,
+      "R2": 0.9796248132118229,
+      "Mean_Error": 0.004329206883435506,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 314,
+      "MSE": 0.0004365746591283078,
+      "RMSE": 0.020894369077057766,
+      "MAE": 0.005734967309683312,
+      "R2": 0.9994248043542263,
+      "Mean_Error": -0.00012582926214270757,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.034647899912670255,
+      "training_evaluation_seconds": 0.06870050053112209,
+      "validation_evaluation_seconds": 0.06398120010271668,
+      "hyperparameter_candidates": 20.0,
+      "selected_validation_prediction_seconds": 0.0015685998369008303,
+      "final_refit_fit_seconds": 0.0018954998813569546,
+      "test_prediction_seconds": 0.0008839999791234732,
+      "model_workflow_seconds": 0.19580979994498193
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Decision Tree": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 2
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 251,
+      "MSE": 0.002493715710243283,
+      "RMSE": 0.049937117560420755,
+      "MAE": 0.03438858959383192,
+      "R2": 0.996757337521007,
+      "Mean_Error": 4.644359266360216e-18,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.011174214908675153,
+      "RMSE": 0.10570815913956289,
+      "MAE": 0.07765143848577101,
+      "R2": 0.9837851617046732,
+      "Mean_Error": -0.045300697132208835,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 314,
+      "MSE": 0.002558162947358009,
+      "RMSE": 0.05057828533430141,
+      "MAE": 0.03423819826409114,
+      "R2": 0.9966295703203715,
+      "Mean_Error": -9.54650371492969e-18,
+      "Negative_Predictions": 0
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.04494300018996,
+      "training_evaluation_seconds": 0.10384929995052516,
+      "validation_evaluation_seconds": 0.10586669971235096,
+      "hyperparameter_candidates": 36.0,
+      "selected_validation_prediction_seconds": 0.0009423000738024712,
+      "final_refit_fit_seconds": 0.002323599997907877,
+      "test_prediction_seconds": 0.0005681999027729034,
+      "model_workflow_seconds": 0.29129089997150004
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Support Vector Regression": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__C": 100.0,
+      "model__epsilon": 0.01,
+      "model__gamma": 1.0
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 251,
+      "MSE": 0.004949069778461178,
+      "RMSE": 0.0703496252901263,
+      "MAE": 0.04324406238894944,
+      "R2": 0.993564557976431,
+      "Mean_Error": -0.00044733111730176317,
+      "Negative_Predictions": 4
+    },
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.005895840061605017,
+      "RMSE": 0.0767843738113753,
+      "MAE": 0.05830897074855343,
+      "R2": 0.9914445807606748,
+      "Mean_Error": -0.015368414574173907,
+      "Negative_Predictions": 1
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 314,
+      "MSE": 0.0045613110829171065,
+      "RMSE": 0.06753747909803198,
+      "MAE": 0.043663568068959116,
+      "R2": 0.9939903835024427,
+      "Mean_Error": 0.0022001605155695285,
+      "Negative_Predictions": 9
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 0.23275540070608258,
+      "training_evaluation_seconds": 0.2020006999373436,
+      "validation_evaluation_seconds": 0.1356640993617475,
+      "hyperparameter_candidates": 48.0,
+      "selected_validation_prediction_seconds": 0.001335300039499998,
+      "final_refit_fit_seconds": 0.047845699824392796,
+      "test_prediction_seconds": 0.0009743000846356153,
+      "model_workflow_seconds": 0.6605749998707324
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Multi-Layer Perceptron": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__alpha": 0.01,
+      "model__hidden_layer_sizes": [
+        100
+      ]
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 251,
+      "MSE": 0.002572818685785132,
+      "RMSE": 0.05072296014415101,
+      "MAE": 0.03610966291276578,
+      "R2": 0.9966544772592247,
+      "Mean_Error": 0.00015646364250834776,
+      "Negative_Predictions": 6
+    },
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.004574694644301185,
+      "RMSE": 0.06763648900039966,
+      "MAE": 0.05147087708528361,
+      "R2": 0.9933616871955584,
+      "Mean_Error": -0.015296041871814887,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 314,
+      "MSE": 0.002318520223554391,
+      "RMSE": 0.048151014771803,
+      "MAE": 0.03420306745104309,
+      "R2": 0.9969453042925365,
+      "Mean_Error": 1.579020763459737e-06,
+      "Negative_Predictions": 6
+    },
+    "computational_timing_seconds": {
+      "candidate_fit_seconds": 5.798835300374776,
+      "training_evaluation_seconds": 0.025820099748671055,
+      "validation_evaluation_seconds": 0.023234300082549453,
+      "hyperparameter_candidates": 9.0,
+      "selected_validation_prediction_seconds": 0.0009036001283675432,
+      "final_refit_fit_seconds": 0.46518769999966025,
+      "test_prediction_seconds": 0.0006824000738561153,
+      "model_workflow_seconds": 6.3335258001461625
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  }
+}

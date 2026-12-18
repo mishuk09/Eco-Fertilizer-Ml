@@ -1,0 +1,441 @@
+Repetition,Protocol,Method,Selected_Model,RealOnly_Model,Validation_MSE,RealOnly_Validation_MSE,Validation_Change_pct,Test_MSE,RealOnly_Test_MSE,Test_Change_pct,Mean_SE_Difference,N_Lower_Error_of_18
+1,augment_then_split,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.005851459916,0.008919614011,-34.39783483,0.05691246254,0.02122329583,168.1603413,0.03568916672,7
+1,augment_then_split,ctgan_exploratory,Random Forest,Multi-Layer Perceptron,0.3189037772,0.008919614011,3475.309165,0.1297992522,0.02122329583,511.5885734,0.1085759564,6
+1,augment_then_split,empirically_calibrated_noise,K-Nearest Neighbors,Multi-Layer Perceptron,0.0157125772,0.008919614011,76.15759136,0.07254792317,0.02122329583,241.8315598,0.05132462734,5
+1,augment_then_split,gan_exploratory,K-Nearest Neighbors,Multi-Layer Perceptron,0.3490791065,0.008919614011,3813.612249,0.2875844847,0.02122329583,1255.041587,0.2663611889,4
+1,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004665536807,0.008919614011,-47.69351228,0.02941156478,0.02122329583,38.58151446,0.008188268956,6
+1,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005446146354,0.008919614011,-38.94190548,0.02424768065,0.02122329583,14.25030704,0.00302438482,8
+1,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01142178327,0.008919614011,28.05243877,0.02855787483,0.02122329583,34.55909515,0.00733457901,5
+1,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.09964052998,0.008919614011,1017.094639,0.07799788366,0.02122329583,267.5107028,0.05677458783,9
+1,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01183266081,0.008919614011,32.65888855,0.06955033544,0.02122329583,227.7075154,0.04832703961,6
+1,split_then_augment,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.02442841052,0.008919614011,173.8729556,0.1682657229,0.02122329583,692.8350255,0.147042427,5
+1,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007857786898,0.008919614011,-11.90440653,0.03164239619,0.02122329583,49.09275375,0.01041910036,7
+1,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01093683996,0.008919614011,22.61561931,0.03822695661,0.02122329583,80.11790872,0.01700366078,6
+2,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004227349679,0.006078944096,-30.45914533,0.01103561917,0.01374390789,-19.70537595,-0.002708288717,9
+2,augment_then_split,ctgan_exploratory,K-Nearest Neighbors,Multi-Layer Perceptron,0.4736882479,0.006078944096,7692.278403,0.3725234797,0.01374390789,2610.462575,0.3587795718,1
+2,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01046400765,0.006078944096,72.13528344,0.0137180294,0.01374390789,-0.1882906245,-2.587848735e-05,11
+2,augment_then_split,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.3335671468,0.006078944096,5387.254719,0.3299147312,0.01374390789,2300.44341,0.3161708233,8
+2,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00459155646,0.006078944096,-24.46786173,0.01077338811,0.01374390789,-21.61335629,-0.002970519771,11
+2,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004200944277,0.006078944096,-30.89352015,0.01370604617,0.01374390789,-0.2754800185,-3.786171775e-05,11
+2,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006483832598,0.006078944096,6.660507082,0.01058604151,0.01374390789,-22.97648096,-0.003157866374,11
+2,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.03216246386,0.006078944096,429.0797769,0.1330336521,0.01374390789,867.9463306,0.1192897442,5
+2,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007989408394,0.006078944096,31.42756814,0.01757771092,0.01374390789,27.89456289,0.003833803038,7
+2,split_then_augment,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.05875372712,0.006078944096,866.5120487,0.500276054,0.01374390789,3539.984042,0.4865321461,7
+2,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006268788169,0.006078944096,3.122977774,0.01118335683,0.01374390789,-18.63044398,-0.002560551057,8
+2,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00817557555,0.006078944096,34.4900598,0.009761258265,0.01374390789,-28.97756342,-0.003982649621,10
+3,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.004344061707,0.01225589332,-64.55532376,0.01115719659,0.02173750209,-48.6730511,-0.01058030551,12
+3,augment_then_split,ctgan_exploratory,K-Nearest Neighbors,Support Vector Regression,0.3076944668,0.01225589332,2410.583756,0.181926772,0.02173750209,736.9258402,0.1601892699,2
+3,augment_then_split,empirically_calibrated_noise,Support Vector Regression,Support Vector Regression,0.01359918295,0.01225589332,10.96035674,0.0185852561,0.02173750209,-14.50141777,-0.003152245997,12
+3,augment_then_split,gan_exploratory,Decision Tree,Support Vector Regression,0.2641132416,0.01225589332,2054.989724,0.7458564669,0.02173750209,3331.196758,0.7241189648,4
+3,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.004406576346,0.01225589332,-64.04524557,0.01224997201,0.02173750209,-43.64590761,-0.009487530086,12
+3,augment_then_split,smogn_sensitivity,Support Vector Regression,Support Vector Regression,0.004538650405,0.01225589332,-62.96760843,0.01769766523,0.02173750209,-18.58464162,-0.004039836861,10
+3,split_then_augment,constrained_random_interpolation,Support Vector Regression,Support Vector Regression,0.01115065155,0.01225589332,-9.018043329,0.01833950006,0.02173750209,-15.63198023,-0.003398002034,12
+3,split_then_augment,ctgan_exploratory,Support Vector Regression,Support Vector Regression,0.04515043378,0.01225589332,268.3977381,0.03209336558,0.02173750209,47.64054051,0.01035586348,8
+3,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Support Vector Regression,0.01138539389,0.01225589332,-7.102700776,0.01128303901,0.02173750209,-48.0941326,-0.01045446309,10
+3,split_then_augment,gan_exploratory,Support Vector Regression,Support Vector Regression,0.07096769904,0.01225589332,479.049582,0.6737991956,0.02173750209,2999.70848,0.6520616935,3
+3,split_then_augment,midpoint_interpolation,Support Vector Regression,Support Vector Regression,0.01136339438,0.01225589332,-7.282202257,0.01868673886,0.02173750209,-14.0345621,-0.00305076323,11
+3,split_then_augment,smogn_sensitivity,Support Vector Regression,Support Vector Regression,0.01385129458,0.01225589332,13.01742124,0.02254701787,0.02173750209,3.724051534,0.0008095157743,10
+4,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005328043363,0.009839359078,-45.84969081,0.02424032014,0.02617042867,-7.375150611,-0.001930108529,12
+4,augment_then_split,ctgan_exploratory,Random Forest,Multi-Layer Perceptron,0.3435484397,0.009839359078,3391.573353,0.3491349781,0.02617042867,1234.082,0.3229645494,4
+4,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01279978947,0.009839359078,30.08763445,0.02212404177,0.02617042867,-15.46167604,-0.004046386896,8
+4,augment_then_split,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.1400148447,0.009839359078,1323.007775,0.6738757223,0.02617042867,2474.951029,0.6477052936,6
+4,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005010617093,0.009839359078,-49.07577767,0.02229724467,0.02617042867,-14.79984928,-0.003873183999,10
+4,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004455632463,0.009839359078,-54.71623276,0.021019581,0.02617042867,-19.68193848,-0.005150847668,6
+4,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008550352643,0.009839359078,-13.10051219,0.02553329737,0.02617042867,-2.434546671,-0.0006371313019,12
+4,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.02797212312,0.009839359078,184.2880608,0.4116213764,0.02617042867,1472.849194,0.3854509477,5
+4,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007038311327,0.009839359078,-28.46778666,0.02212404177,0.02617042867,-15.46167604,-0.004046386896,8
+4,split_then_augment,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.1702761343,0.009839359078,1630.561238,0.5853052666,0.02617042867,2136.513868,0.5591348379,4
+4,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008462856122,0.009839359078,-13.98976239,0.03236452086,0.02617042867,23.66828709,0.006194092188,7
+4,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009080945682,0.009839359078,-7.707955264,0.02327864443,0.02617042867,-11.0498161,-0.002891784238,8
+5,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007266674609,0.0147010376,-50.57032839,0.01436474809,0.02462356095,-41.66258845,-0.01025881287,11
+5,augment_then_split,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.4688035925,0.0147010376,3088.914995,0.09706425559,0.02462356095,294.1926019,0.07244069464,7
+5,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01113803379,0.0147010376,-24.23641043,0.02021570891,0.02462356095,-17.90095287,-0.004407852041,8
+5,augment_then_split,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.2756596227,0.0147010376,1775.103174,0.4768196723,0.02462356095,1836.436705,0.4521961113,3
+5,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005705418629,0.0147010376,-61.19036775,0.01414176515,0.02462356095,-42.56815585,-0.0104817958,11
+5,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005424108261,0.0147010376,-63.10390866,0.01469182429,0.02462356095,-40.3342826,-0.009931736661,10
+5,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01676763535,0.0147010376,14.05749585,0.03011026536,0.02462356095,22.28233529,0.005486704404,8
+5,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.1400312755,0.0147010376,852.5264768,0.08619280694,0.02462356095,250.042007,0.06156924598,7
+5,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01691111244,0.0147010376,15.03346158,0.02572960877,0.02462356095,4.491827247,0.001106047813,7
+5,split_then_augment,gan_exploratory,Decision Tree,Multi-Layer Perceptron,0.08900543503,0.0147010376,505.4364151,0.2412566896,0.02462356095,879.7798543,0.2166331287,2
+5,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01596723651,0.0147010376,8.612990079,0.02655740041,0.02462356095,7.853614122,0.001933839462,8
+5,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01456302465,0.0147010376,-0.9387973404,0.01767455433,0.02462356095,-28.22096542,-0.00694900662,12
+6,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008949360889,0.01290301955,-30.64134442,0.00468782509,0.00662117445,-29.19949285,-0.00193334936,10
+6,augment_then_split,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.4544682755,0.01290301955,3422.185437,0.2289124065,0.00662117445,3357.277983,0.222291232,3
+6,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0122538927,0.01290301955,-5.030813504,0.007704876162,0.00662117445,16.3672128,0.001083701712,9
+6,augment_then_split,gan_exploratory,K-Nearest Neighbors,Multi-Layer Perceptron,0.2944718489,0.01290301955,2182.19331,0.2083718033,0.00662117445,3047.052005,0.2017506289,3
+6,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009782656489,0.01290301955,-24.18320029,0.005929234804,0.00662117445,-10.45040651,-0.000691939646,9
+6,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003446278475,0.01290301955,-73.29091488,0.007356664378,0.00662117445,11.10814907,0.0007354899275,9
+6,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01366848565,0.01290301955,5.932457105,0.005148384637,0.00662117445,-22.24363403,-0.001472789814,10
+6,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.09529086852,0.01290301955,638.5160361,0.1705118332,0.00662117445,2475.250577,0.1638906587,3
+6,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01432456553,0.01290301955,11.01715745,0.007704876162,0.00662117445,16.3672128,0.001083701712,9
+6,split_then_augment,gan_exploratory,Decision Tree,Multi-Layer Perceptron,0.04379496105,0.01290301955,239.4163737,0.2202159275,0.00662117445,3225.934533,0.2135947531,6
+6,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01438937639,0.01290301955,11.51944965,0.005929234804,0.00662117445,-10.45040651,-0.000691939646,9
+6,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01447387094,0.01290301955,12.17429288,0.00576885225,0.00662117445,-12.87267397,-0.0008523222006,12
+7,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006222913466,0.01287447507,-51.66472084,0.007139632466,0.007826689204,-8.778382789,-0.000687056738,10
+7,augment_then_split,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.251498253,0.01287447507,1853.464135,0.09010825312,0.007826689204,1051.294638,0.08228156394,5
+7,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01153709292,0.01287447507,-10.3878577,0.0144157657,0.007826689204,84.18727669,0.006589076496,9
+7,augment_then_split,gan_exploratory,Decision Tree,Multi-Layer Perceptron,0.2382820898,0.01287447507,1750.810138,0.2647734982,0.007826689204,3282.95659,0.256946809,3
+7,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006479089852,0.01287447507,-49.67492021,0.006998399173,0.007826689204,-10.58289156,-0.0008282900315,11
+7,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005727555182,0.01287447507,-55.51232069,0.006894706698,0.007826689204,-11.90774901,-0.0009319825061,13
+7,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01705091367,0.01287447507,32.43968066,0.007306399225,0.007826689204,-6.64763817,-0.0005202899788,11
+7,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.1068096869,0.01287447507,729.623626,0.09001502358,0.007826689204,1050.103463,0.08218833437,10
+7,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01674659948,0.01287447507,30.07597893,0.008251811902,0.007826689204,5.431705373,0.0004251226981,11
+7,split_then_augment,gan_exploratory,Random Forest,Multi-Layer Perceptron,0.1250096577,0.01287447507,870.9883861,0.3208913183,0.007826689204,3999.962448,0.3130646291,2
+7,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01889480494,0.01287447507,46.76175019,0.00842650251,0.007826689204,7.663691382,0.0005998133065,11
+7,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01647571296,0.01287447507,27.97192018,0.02358154283,0.007826689204,201.296528,0.01575485362,5
+8,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005193521322,0.01441995898,-63.98379961,0.02110023273,0.01211968704,74.098825,0.008980545688,4
+8,augment_then_split,ctgan_exploratory,Decision Tree,Multi-Layer Perceptron,0.3495553888,0.01441995898,2324.108066,0.4299568287,0.01211968704,3447.590192,0.4178371417,1
+8,augment_then_split,empirically_calibrated_noise,Decision Tree,Multi-Layer Perceptron,0.01019757748,0.01441995898,-29.2815084,0.03231715553,0.01211968704,166.6500828,0.02019746849,6
+8,augment_then_split,gan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.2858995317,0.01441995898,1882.665361,0.4440306488,0.01211968704,3563.713818,0.4319109617,1
+8,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004459333657,0.01441995898,-69.07526808,0.03031555495,0.01211968704,150.1348001,0.01819586791,5
+8,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00506870561,0.01441995898,-64.84937567,0.01540743397,0.01211968704,27.12732531,0.003287746924,8
+8,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01489833204,0.01441995898,3.317437038,0.03897753586,0.01211968704,221.6051349,0.02685784882,4
+8,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.07558954215,0.01441995898,424.2008126,0.1394677776,0.01211968704,1050.753952,0.1273480905,3
+8,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01498807982,0.01441995898,3.939822858,0.04290933313,0.01211968704,254.0465442,0.03078964609,7
+8,split_then_augment,gan_exploratory,Multi-Layer Perceptron,Multi-Layer Perceptron,0.04517013414,0.01441995898,213.2473137,0.9965433591,0.01211968704,8122.517263,0.984423672,2
+8,split_then_augment,midpoint_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01611994534,0.01441995898,11.78912064,0.03816808435,0.01211968704,214.9263197,0.02604839731,3
+8,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01539328459,0.01441995898,6.749850061,0.03551925526,0.01211968704,193.0707298,0.02339956822,2
+9,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004982466207,0.005067248226,-1.673137277,0.01960762179,0.01218186707,60.95744337,0.007425754717,9
+9,augment_then_split,ctgan_exploratory,K-Nearest Neighbors,Multi-Layer Perceptron,0.3741373461,0.005067248226,7283.442243,0.437687894,0.01218186707,3492.945905,0.4255060269,3
+9,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01316400784,0.005067248226,159.7861256,0.03147726287,0.01218186707,158.3944045,0.0192953958,6
+9,augment_then_split,gan_exploratory,Decision Tree,Multi-Layer Perceptron,0.2911390801,0.005067248226,5645.506577,0.6283776635,0.01218186707,5058.303402,0.6161957965,3
+9,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004745968289,0.005067248226,-6.340323637,0.01404510707,0.01218186707,15.29519235,0.001863240004,8
+9,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004402828795,0.005067248226,-13.11203638,0.02242721264,0.01218186707,84.10324551,0.01024534557,6
+9,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006428451378,0.005067248226,26.86276834,0.01274102657,0.01218186707,4.590096877,0.0005591595024,8
+9,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.1690479271,0.005067248226,3236.089324,0.1386591293,0.01218186707,1038.242016,0.1264772623,6
+9,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006921241267,0.005067248226,36.58776832,0.02507902346,0.01218186707,105.8717544,0.01289715639,5
+9,split_then_augment,gan_exploratory,Decision Tree,Multi-Layer Perceptron,0.05396777789,0.005067248226,965.0312652,0.7968243025,0.01218186707,6441.06877,0.7846424355,5
+9,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006347038204,0.005067248226,25.25611379,0.01491109067,0.01218186707,22.40398442,0.002729223598,6
+9,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005193692062,0.005067248226,2.49531561,0.01689801562,0.01218186707,38.71449691,0.004716148548,6
+10,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003873329765,0.01414142535,-72.61004694,0.007039466108,0.01092220309,-35.54902752,-0.003882736979,7
+10,augment_then_split,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.4877195058,0.01414142535,3348.870915,0.1818776175,0.01092220309,1565.209995,0.1709554144,5
+10,augment_then_split,empirically_calibrated_noise,K-Nearest Neighbors,Multi-Layer Perceptron,0.007022954053,0.01414142535,-50.33772142,0.03772411045,0.01092220309,245.3892053,0.02680190736,3
+10,augment_then_split,gan_exploratory,K-Nearest Neighbors,Multi-Layer Perceptron,0.4430817004,0.01414142535,3033.218112,0.6065130878,0.01092220309,5453.028842,0.5955908847,1
+10,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004646129385,0.01414142535,-67.14525396,0.01185073261,0.01092220309,8.50130246,0.0009285295215,7
+10,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003228508494,0.01414142535,-77.16985089,0.01028378751,0.01092220309,-5.845117278,-0.0006384155753,10
+10,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01380316177,0.01414142535,-2.392004848,0.009881640177,0.01092220309,-9.527042341,-0.001040562909,8
+10,split_then_augment,ctgan_exploratory,Support Vector Regression,Multi-Layer Perceptron,0.08398679226,0.01414142535,493.9061317,0.02128420917,0.01092220309,94.87102551,0.01036200608,6
+10,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01733849444,0.01414142535,22.60782779,0.009171819424,0.01092220309,-16.02592125,-0.001750383663,6
+10,split_then_augment,gan_exploratory,Random Forest,Multi-Layer Perceptron,0.1663513125,0.01414142535,1076.340492,0.1410879874,0.01092220309,1191.753928,0.1301657843,3
+10,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01360498002,0.01414142535,-3.793431827,0.008580292015,0.01092220309,-21.44174628,-0.002341911073,7
+10,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01535122716,0.01414142535,8.555020304,0.007649304637,0.01092220309,-29.96555206,-0.00327289845,9
+11,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00604259303,0.009935689324,-39.18295115,0.02136963679,0.01039015401,105.6719926,0.01097948278,5
+11,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01437927299,0.009935689324,44.72345623,0.01120597041,0.01039015401,7.851822015,0.0008158164056,8
+11,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005842762752,0.009935689324,-41.19418833,0.0184965161,0.01039015401,78.01965286,0.008106362092,9
+11,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004874335026,0.009935689324,-50.94114895,0.01741311597,0.01039015401,67.59247219,0.007022961964,8
+11,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01139665342,0.009935689324,14.70420469,0.02423564729,0.01039015401,133.2559004,0.01384549328,10
+11,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01156666825,0.009935689324,16.41535753,0.01947007378,0.01039015401,87.38965526,0.009079919772,7
+11,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007403855639,0.009935689324,-25.4822147,0.009434172193,0.01039015401,-9.200843569,-0.0009559818147,8
+11,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01123833169,0.009935689324,13.11073971,0.00725411421,0.01039015401,-30.18280381,-0.003136039797,9
+12,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.002953002571,0.00720600437,-59.02025007,0.008506176326,0.005568433668,52.75707377,0.002937742658,8
+12,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009936593529,0.00720600437,37.89324872,0.01436438639,0.005568433668,157.9609859,0.008795952725,5
+12,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.002997103033,0.00720600437,-58.40825402,0.006945242048,0.005568433668,24.72523625,0.00137680838,8
+12,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004724248617,0.00720600437,-34.44010891,0.005813701289,0.005568433668,4.404607034,0.0002452676208,8
+12,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005543377226,0.00720600437,-23.07280233,0.005437310889,0.005568433668,-2.354751566,-0.0001311227794,9
+12,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008070931928,0.00720600437,12.00287307,0.009288806422,0.005568433668,66.81183571,0.003720372754,8
+12,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004958445756,0.00720600437,-31.1900812,0.006523429775,0.005568433668,17.15017479,0.0009549961067,10
+12,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005707922713,0.00720600437,-20.7893526,0.007027267423,0.005568433668,26.1982784,0.001458833755,6
+13,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00629107337,0.009709997235,-35.21034849,0.01706485392,0.01991616211,-14.31655444,-0.002851308189,12
+13,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01251250016,0.009709997235,28.86203628,0.02663011887,0.01991616211,33.71109716,0.006713956763,10
+13,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005911044752,0.009709997235,-39.12413558,0.02156433032,0.01991616211,8.275531204,0.001648168209,10
+13,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00546503199,0.009709997235,-43.7174712,0.02979933767,0.01991616211,49.62389594,0.009883175566,8
+13,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00915410687,0.009709997235,-5.724928149,0.02953235511,0.01991616211,48.28336377,0.009616193,5
+13,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01023835051,0.009709997235,5.441332909,0.0761621631,0.01991616211,282.413854,0.05624600098,5
+13,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01004332333,0.009709997235,3.43281349,0.01597438264,0.01991616211,-19.79186275,-0.003941779465,11
+13,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01133269282,0.009709997235,16.71159678,0.05486564858,0.01991616211,175.4830387,0.03494948647,4
+14,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005364516305,0.02108100746,-74.55284661,0.007838747353,0.00498799877,57.15215088,0.002850748583,9
+14,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01385752785,0.02108100746,-34.26534346,0.01577708277,0.00498799877,216.3008553,0.010789084,6
+14,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006430783122,0.02108100746,-69.49489661,0.005199383997,0.00498799877,4.237876486,0.0002113852266,11
+14,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005484378748,0.02108100746,-73.98426637,0.01187295995,0.00498799877,138.0305308,0.006884961179,7
+14,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.02305885451,0.02108100746,9.382127746,0.03395251091,0.00498799877,580.6840273,0.02896451214,5
+14,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0189420066,0.02108100746,-10.14657798,0.01075269948,0.00498799877,115.571414,0.005764700707,7
+14,split_then_augment,midpoint_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.02321763958,0.02108100746,10.13534161,0.03295548676,0.00498799877,560.6955671,0.02796748799,7
+14,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.02223187701,0.02108100746,5.459272059,0.009713384215,0.00498799877,94.73509644,0.004725385444,10
+15,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006197507675,0.01752596887,-64.63814514,0.008460367711,0.006545752107,29.24974201,0.001914615604,5
+15,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01042175674,0.01752596887,-40.53534605,0.01213241868,0.006545752107,85.34797043,0.005586666575,3
+15,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006897299973,0.01752596887,-60.64525719,0.006570368537,0.006545752107,0.3760672509,2.461642986e-05,8
+15,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004173382665,0.01752596887,-76.18743537,0.006173057174,0.006545752107,-5.693691526,-0.0003726949335,8
+15,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01412883478,0.01752596887,-19.38343104,0.004487891871,0.006545752107,-31.43810218,-0.002057860236,11
+15,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01549850849,0.01752596887,-11.56832124,0.005849923191,0.006545752107,-10.63023629,-0.0006958289151,10
+15,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01465325977,0.01752596887,-16.39115715,0.01154308219,0.006545752107,76.3446278,0.004997330084,4
+15,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01486624639,0.01752596887,-15.17589412,0.007750741619,0.006545752107,18.40872511,0.001204989513,9
+16,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00336413034,0.007510168503,-55.20566098,0.02310249224,0.02308280631,0.08528395437,1.968592831e-05,9
+16,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01216843322,0.007510168503,62.02610121,0.02214903565,0.02308280631,-4.045308215,-0.0009337706608,11
+16,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00265371871,0.007510168503,-64.66499109,0.03089549778,0.02308280631,33.84636757,0.007812691477,6
+16,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003989759535,0.007510168503,-46.87523278,0.02049464778,0.02308280631,-11.21249512,-0.002588158523,8
+16,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006858106477,0.007510168503,-8.682388761,0.02594673201,0.02308280631,12.40718161,0.0028639257,12
+16,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01263456744,0.007510168503,68.23280909,0.01770027764,0.02308280631,-23.31834612,-0.005382528672,9
+16,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007179338099,0.007510168503,-4.405099618,0.03397279455,0.02308280631,47.1779215,0.01088998825,6
+16,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005147736645,0.007510168503,-31.45644278,0.02309670256,0.02308280631,0.0602017355,1.38962556e-05,9
+17,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004154387923,0.0098675613,-57.89853443,0.02247536155,0.01648377695,36.34837221,0.005991584598,6
+17,augment_then_split,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01197830632,0.0098675613,21.39074647,0.02550606402,0.01648377695,54.73434333,0.009022287071,7
+17,augment_then_split,midpoint_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.005575404722,0.0098675613,-43.49764291,0.02772513483,0.01648377695,68.19649352,0.01124135788,6
+17,augment_then_split,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.00487793656,0.0098675613,-50.56593608,0.02841826392,0.01648377695,72.40141022,0.01193448697,6
+17,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01030446178,0.0098675613,4.427643941,0.02384171288,0.01648377695,44.6374393,0.007357935936,5
+17,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01403770159,0.0098675613,42.26110346,0.0170993878,0.01648377695,3.73464681,0.0006156108499,5
+17,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01012838758,0.0098675613,2.643269923,0.02044533987,0.01648377695,24.03310195,0.003961562924,6
+17,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01139408213,0.0098675613,15.47009219,0.01824381331,0.01648377695,10.6773852,0.001760036359,9
+18,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004291230521,0.01135826189,-62.2193029,0.007799194083,0.01102305039,-29.24649886,-0.003223856303,13
+18,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009356734117,0.01135826189,-17.62177869,0.007320612972,0.01102305039,-33.58813837,-0.003702437414,13
+18,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004683116004,0.01135826189,-58.76907885,0.01200899569,0.01102305039,8.944396198,0.0009859453073,10
+18,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004987730932,0.01135826189,-56.08719908,0.009994629485,0.01102305039,-9.329730597,-0.001028420901,8
+18,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.0142979525,0.01135826189,25.88151813,0.01159512252,0.01102305039,5.189780594,0.000572072135,13
+18,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01586275167,0.01135826189,39.65826659,0.007320612972,0.01102305039,-33.58813837,-0.003702437414,13
+18,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01309740424,0.01135826189,15.3116944,0.01031594243,0.01102305039,-6.414812007,-0.0007071079525,10
+18,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01367122573,0.01135826189,20.36371288,0.007518897425,0.01102305039,-31.78932184,-0.003504152961,12
+19,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006240651476,0.008720008682,-28.43296717,0.006063839614,0.00519400335,16.74693306,0.0008698362632,6
+19,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008783002307,0.008720008682,0.7224032372,0.01008591063,0.00519400335,94.18375288,0.004891907282,10
+19,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005350571129,0.008720008682,-38.64030044,0.008071094664,0.00519400335,55.39255792,0.002877091314,7
+19,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005152788749,0.008720008682,-40.90844474,0.007688061429,0.00519400335,48.01802985,0.002494058078,6
+19,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.0110272172,0.008720008682,26.45878694,0.006112462532,0.00519400335,17.68306873,0.0009184591816,10
+19,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01031661993,0.008720008682,18.30974379,0.01008591063,0.00519400335,94.18375288,0.004891907282,10
+19,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008855447209,0.008720008682,1.553192571,0.008312669935,0.00519400335,60.0435998,0.003118666585,5
+19,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01060347555,0.008720008682,21.59936918,0.00458387605,0.00519400335,-11.7467637,-0.0006101273007,10
+20,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00317447473,0.01531964234,-79.27840181,0.008571184125,0.007861474689,9.027688367,0.0007097094369,6
+20,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009312702174,0.01531964234,-39.21070762,0.005704626784,0.007861474689,-27.43566558,-0.002156847905,13
+20,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003649237099,0.01531964234,-76.17935838,0.01083019916,0.007861474689,37.76294637,0.002968724475,4
+20,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005167815105,0.01531964234,-66.26673789,0.00883216712,0.007861474689,12.34745985,0.0009706924307,8
+20,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01272874574,0.01531964234,-16.91225254,0.008571184125,0.007861474689,9.027688367,0.0007097094369,6
+20,split_then_augment,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.02145236872,0.01531964234,40.03178562,0.01127839202,0.007861474689,43.46407597,0.003416917327,8
+20,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01767435224,0.01531964234,15.3705279,0.009491315877,0.007861474689,20.73200325,0.001629841188,6
+20,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01712134624,0.01531964234,11.76074389,0.009484939984,0.007861474689,20.65090023,0.001623465295,8
+21,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00453167187,0.01114587762,-59.34217094,0.03978768347,0.03145850442,26.47671656,0.008329179051,11
+21,augment_then_split,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01577144292,0.01114587762,41.50023406,0.07414156276,0.03145850442,135.6805072,0.04268305835,7
+21,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005112975708,0.01114587762,-54.12675536,0.02916714196,0.03145850442,-7.283761584,-0.002291362464,9
+21,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005135220518,0.01114587762,-53.92717655,0.0211879761,0.03145850442,-32.64785949,-0.01027052832,10
+21,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01100400058,0.01114587762,-1.272910441,0.02408956521,0.03145850442,-23.42431513,-0.007368939205,11
+21,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01570205939,0.01114587762,40.87773009,0.01937867396,0.03145850442,-38.39925223,-0.01207983046,10
+21,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01101460797,0.01114587762,-1.177741713,0.01906943246,0.03145850442,-39.38226622,-0.01238907196,12
+21,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01120656945,0.01114587762,0.5445226663,0.02025699725,0.03145850442,-35.60724636,-0.01120150717,9
+22,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003642699075,0.004648079638,-21.63002017,0.02351051164,0.02020413074,16.36487579,0.003306380892,5
+22,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01036357473,0.004648079638,122.964655,0.02067754049,0.02020413074,2.343133472,0.0004734097469,5
+22,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004380411382,0.004648079638,-5.758684808,0.02320973008,0.02020413074,14.8761626,0.00300559934,4
+22,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003695701412,0.004648079638,-20.48971404,0.0219946378,0.02020413074,8.862084111,0.001790507063,7
+22,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003925083114,0.004648079638,-15.55473616,0.01974734236,0.02020413074,-2.260866285,-0.0004567883859,7
+22,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008068514385,0.004648079638,73.588127,0.02211740497,0.02020413074,9.469718122,0.001913274225,5
+22,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004478796928,0.004648079638,-3.641992461,0.01934178909,0.02020413074,-4.268145267,-0.0008623416529,8
+22,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004595632745,0.004648079638,-1.128356162,0.02037947793,0.02020413074,0.8678779219,0.0001753471848,10
+23,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007235652818,0.006497899449,11.35372092,0.0168067286,0.01292006538,30.08238043,0.00388666322,5
+23,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01081297007,0.006497899449,66.40716211,0.01643219527,0.01292006538,27.18353032,0.003512129897,4
+23,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006894085745,0.006497899449,6.097144148,0.01519471922,0.01292006538,17.60559079,0.002274653846,6
+23,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005237261088,0.006497899449,-19.40070589,0.01202327949,0.01292006538,-6.941032136,-0.000896785889,9
+23,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007270230152,0.006497899449,11.88585187,0.0146073959,0.01292006538,13.05976766,0.001687330523,6
+23,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01118543022,0.006497899449,72.13917063,0.01479013708,0.01292006538,14.47416592,0.001870071703,8
+23,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007380867098,0.006497899449,13.58850896,0.01641045381,0.01292006538,27.01525362,0.003490388438,6
+23,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008607898953,0.006497899449,32.47202455,0.01085667478,0.01292006538,-15.97043466,-0.002063390602,12
+24,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005502213382,0.01248550137,-55.93117794,0.006590248909,0.00651743349,1.117240692,7.281541909e-05,10
+24,augment_then_split,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.01041522903,0.01248550137,-16.58141134,0.01665396663,0.00651743349,155.5295218,0.01013653314,5
+24,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005460397152,0.01248550137,-56.26609625,0.00653979455,0.00651743349,0.3430960981,2.236105886e-05,11
+24,augment_then_split,smogn_sensitivity,Decision Tree,Multi-Layer Perceptron,0.0246653944,0.01248550137,97.55229421,0.03036117495,0.00651743349,365.8455663,0.02384374146,7
+24,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01128448774,0.01248550137,-9.619266335,0.007521125273,0.00651743349,15.4001078,0.001003691782,8
+24,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01337288899,0.01248550137,7.107344701,0.01262264571,0.00651743349,93.67509817,0.006105212218,6
+24,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009491170833,0.01248550137,-23.98246132,0.006502094597,0.00651743349,-0.2353517381,-1.533889403e-05,9
+24,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01023080774,0.01248550137,-18.05849491,0.01472337566,0.00651743349,125.9075706,0.008205942169,9
+25,augment_then_split,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.006401780064,0.01101850903,-41.89976115,0.007176065022,0.004211233242,70.40293448,0.00296483178,8
+25,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01197394703,0.01101850903,8.671209484,0.004553563786,0.004211233242,8.128985604,0.0003423305446,9
+25,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006028358407,0.01101850903,-45.28880096,0.005044907058,0.004211233242,19.79642941,0.0008336738154,11
+25,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006188738612,0.01101850903,-43.83324826,0.002847323219,0.004211233242,-32.38742536,-0.001363910024,11
+25,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01032918545,0.01101850903,-6.256051323,0.007176065022,0.004211233242,70.40293448,0.00296483178,8
+25,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01265927262,0.01101850903,14.8909765,0.009268217483,0.004211233242,120.0832144,0.00505698424,9
+25,split_then_augment,midpoint_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01004444537,0.01101850903,-8.840249233,0.006948693523,0.004211233242,65.00376787,0.002737460281,9
+25,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01010889246,0.01101850903,-8.25535077,0.005692095742,0.004211233242,35.16458042,0.0014808625,11
+26,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.002710173759,0.01346072354,-79.8660618,0.01026833395,0.02602520966,-60.54466387,-0.01575687571,14
+26,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Support Vector Regression,0.0102003621,0.01346072354,-24.22129413,0.01153303044,0.02602520966,-55.68515839,-0.01449217922,11
+26,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.002942392007,0.01346072354,-78.14090752,0.01351113454,0.02602520966,-48.08443537,-0.01251407512,12
+26,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Support Vector Regression,0.00350396084,0.01346072354,-73.96900078,0.0166697664,0.02602520966,-35.94761918,-0.009355443258,10
+26,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.01991404585,0.01346072354,47.94186799,0.01026833395,0.02602520966,-60.54466387,-0.01575687571,14
+26,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Support Vector Regression,0.02058872341,0.01346072354,52.95406186,0.02180905513,0.02602520966,-16.20027114,-0.004216154532,11
+26,split_then_augment,midpoint_interpolation,Support Vector Regression,Support Vector Regression,0.02021085498,0.01346072354,50.1468693,0.0349498028,0.02602520966,34.29210852,0.008924593142,7
+26,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Support Vector Regression,0.01466124518,0.01346072354,8.918700666,0.01627932628,0.02602520966,-37.44785732,-0.009745883377,11
+27,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.006054230366,0.009107336166,-33.52358741,0.01389832378,0.01531309754,-9.238978308,-0.001414773762,12
+27,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Support Vector Regression,0.01377490445,0.009107336166,51.25064233,0.02165612892,0.01531309754,41.42226198,0.006343031386,8
+27,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.004855176729,0.009107336166,-46.6893871,0.01681771893,0.01531309754,9.825715444,0.001504621388,10
+27,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Support Vector Regression,0.006215478256,0.009107336166,-31.75305992,0.0151850036,0.01531309754,-0.8364992103,-0.0001280939415,8
+27,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Support Vector Regression,0.0145272002,0.009107336166,59.51096935,0.01329516376,0.01531309754,-13.17782881,-0.00201793377,9
+27,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Support Vector Regression,0.01001189299,0.009107336166,9.932177835,0.01982788883,0.01531309754,29.48320076,0.004514791291,9
+27,split_then_augment,midpoint_interpolation,Support Vector Regression,Support Vector Regression,0.01251805527,0.009107336166,37.45023838,0.02653060601,0.01531309754,73.25433957,0.01121750847,5
+27,split_then_augment,smogn_sensitivity,Support Vector Regression,Support Vector Regression,0.01132450814,0.009107336166,24.34490101,0.01416585418,0.01531309754,-7.491909178,-0.001147243353,10
+28,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006296941999,0.01537896017,-59.05482601,0.005645939651,0.005511325542,2.442499685,0.0001346141085,9
+28,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01133967102,0.01537896017,-26.26503421,0.008917716516,0.005511325542,61.8071088,0.003406390974,5
+28,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006108828133,0.01537896017,-60.27801577,0.00627296663,0.005511325542,13.81956268,0.0007616410866,10
+28,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004340592057,0.01537896017,-71.77577672,0.007885861471,0.005511325542,43.08466105,0.002374535928,6
+28,split_then_augment,constrained_random_interpolation,Random Forest,Multi-Layer Perceptron,0.01820960826,0.01537896017,18.40597842,0.007246735756,0.005511325542,31.48807307,0.001735410213,9
+28,split_then_augment,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.01976953338,0.01537896017,28.54922024,0.008111510061,0.005511325542,47.1789318,0.002600184518,7
+28,split_then_augment,midpoint_interpolation,Random Forest,Multi-Layer Perceptron,0.01832047422,0.01537896017,19.12687215,0.006600678666,0.005511325542,19.76571908,0.001089353123,10
+28,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01708167794,0.01537896017,11.07173535,0.005224085606,0.005511325542,-5.211812182,-0.0002872399369,7
+29,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00340565357,0.01423221532,-76.07081193,0.006359530548,0.007312249975,-13.02908722,-0.0009527194264,12
+29,augment_then_split,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.01226921625,0.01423221532,-13.79264595,0.007763492783,0.007312249975,6.171052816,0.000451242809,11
+29,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003388245243,0.01423221532,-76.19312829,0.00680032286,0.007312249975,-7.000952056,-0.0005119271141,11
+29,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004747568205,0.01423221532,-66.64209964,0.01835956892,0.007312249975,151.0796127,0.01104731894,8
+29,split_then_augment,constrained_random_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01743283707,0.01423221532,22.48857032,0.01206290923,0.007312249975,64.96850178,0.004750659253,10
+29,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01454611194,0.01423221532,2.205535912,0.009276874119,0.007312249975,26.8675736,0.001964624144,10
+29,split_then_augment,midpoint_interpolation,Support Vector Regression,Multi-Layer Perceptron,0.01733754124,0.01423221532,21.81899199,0.01200017053,0.007312249975,64.11050731,0.004687920556,9
+29,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01720821522,0.01423221532,20.91030689,0.02052954073,0.007312249975,180.7554556,0.01321729076,8
+30,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005272829503,0.01015496678,-48.07634907,0.01575803895,0.0179602306,-12.26148872,-0.002202191655,11
+30,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01100822957,0.01015496678,8.402418329,0.01595861672,0.0179602306,-11.14470034,-0.002001613887,11
+30,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005138329364,0.01015496678,-49.40082547,0.01785688328,0.0179602306,-0.575423124,-0.0001033473305,9
+30,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005423278853,0.01015496678,-46.59481443,0.01573119023,0.0179602306,-12.41097857,-0.002229040376,13
+30,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01379299436,0.01015496678,35.82510567,0.01639418469,0.0179602306,-8.71952006,-0.001566045919,9
+30,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01339577672,0.01015496678,31.91354546,0.01630762418,0.0179602306,-9.201476622,-0.001652606424,11
+30,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01265455042,0.01015496678,24.61439505,0.01718606097,0.0179602306,-4.31046598,-0.0007741696384,9
+30,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01063895925,0.01015496678,4.766066502,0.02017436844,0.0179602306,12.32800341,0.002214137841,8
+31,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006072997159,0.005454232021,11.34467943,0.02546837894,0.02255675402,12.90799606,0.002911624921,5
+31,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01339287692,0.005454232021,145.5501869,0.03318800614,0.02255675402,47.13112583,0.01063125212,8
+31,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006019237492,0.005454232021,10.35902889,0.02627970011,0.02255675402,16.50479536,0.003722946093,7
+31,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006260268255,0.005454232021,14.77818015,0.02513420835,0.02255675402,11.42653029,0.002577454323,8
+31,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004594643421,0.005454232021,-15.76002995,0.02546837894,0.02255675402,12.90799606,0.002911624921,5
+31,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004062807417,0.005454232021,-25.510917,0.03093795397,0.02255675402,37.15605509,0.008381199944,9
+31,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004635250683,0.005454232021,-15.0155207,0.02820490015,0.02255675402,25.0397115,0.005648146122,6
+31,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.005060932884,0.005454232021,-7.210898537,0.02963656964,0.02255675402,31.38667742,0.007079815614,4
+32,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005356424564,0.01412999859,-62.09182521,0.01825552387,0.01546769883,18.02352807,0.002787825039,9
+32,augment_then_split,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.01557168327,0.01412999859,10.20300654,0.01819145084,0.01546769883,17.60929043,0.002723752007,7
+32,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005429615669,0.01412999859,-61.5738414,0.01239683066,0.01546769883,-19.85342619,-0.003070868171,9
+32,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005730964094,0.01412999859,-59.44115594,0.01552036935,0.01546769883,0.3405194307,5.267051411e-05,9
+32,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01185902191,0.01412999859,-16.0720234,0.01452271641,0.01546769883,-6.109392421,-0.0009449824213,11
+32,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01917070694,0.01412999859,35.67380646,0.01940509675,0.01546769883,25.45561537,0.003937397917,8
+32,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01039666821,0.01412999859,-26.42130752,0.0136286595,0.01546769883,-11.88954705,-0.00183903933,8
+32,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01268373366,0.01412999859,-10.23542162,0.01552036935,0.01546769883,0.3405194307,5.267051411e-05,9
+33,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003697742678,0.0119721936,-69.11390843,0.02788967589,0.06657764906,-58.10955135,-0.03868797317,12
+33,augment_then_split,empirically_calibrated_noise,K-Nearest Neighbors,Multi-Layer Perceptron,0.008512569492,0.0119721936,-28.8971614,0.02156668413,0.06657764906,-67.60672022,-0.04501096493,8
+33,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003743662765,0.0119721936,-68.73035226,0.007982763489,0.06657764906,-88.00984474,-0.05859488557,14
+33,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00718290467,0.0119721936,-40.00343705,0.01003002272,0.06657764906,-84.93484997,-0.05654762634,12
+33,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01247614657,0.0119721936,4.209362017,0.0156392436,0.06657764906,-76.50976894,-0.05093840546,10
+33,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01376730473,0.0119721936,14.99400352,0.04067678571,0.06657764906,-38.90324113,-0.02590086335,12
+33,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01134955695,0.0119721936,-5.200689788,0.01244438071,0.06657764906,-81.30847081,-0.05413326835,15
+33,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01066167379,0.0119721936,-10.94636333,0.02527470634,0.06657764906,-62.03725019,-0.04130294271,15
+34,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006593668773,0.01907852656,-65.43931864,0.01083503771,0.009285425075,16.68865585,0.001549612637,9
+34,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01165342119,0.01907852656,-38.91865206,0.01049436744,0.009285425075,13.01978483,0.00120894237,5
+34,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007833919572,0.01907852656,-58.93855038,0.01325463519,0.009285425075,42.74667108,0.00396921012,7
+34,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005066733804,0.01907852656,-73.44274052,0.01062992319,0.009285425075,14.47966145,0.00134449812,9
+34,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01914281835,0.01907852656,0.3369850905,0.01083503771,0.009285425075,16.68865585,0.001549612637,9
+34,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.02485458004,0.01907852656,30.27515496,0.01049436744,0.009285425075,13.01978483,0.00120894237,5
+34,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01702185735,0.01907852656,-10.78002121,0.01039040984,0.009285425075,11.90020657,0.001104984763,9
+34,split_then_augment,smogn_sensitivity,Support Vector Regression,Multi-Layer Perceptron,0.01751210544,0.01907852656,-8.210388339,0.01709226992,0.009285425075,84.07633234,0.007806844847,6
+35,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004740143653,0.01411929302,-66.42789659,0.008860878323,0.008776817099,0.9577643359,8.406122466e-05,7
+35,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008314552096,0.01411929302,-41.11212166,0.01086620394,0.008776817099,23.80574663,0.002089386839,8
+35,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004359786827,0.01411929302,-69.1217767,0.01097230776,0.008776817099,25.01465664,0.002195490655,8
+35,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003650584851,0.01411929302,-74.14470508,0.007835895481,0.008776817099,-10.72053351,-0.000940921619,7
+35,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01702379268,0.01411929302,20.57114089,0.01015392268,0.008776817099,15.69026181,0.001377105578,6
+35,split_then_augment,empirically_calibrated_noise,Support Vector Regression,Multi-Layer Perceptron,0.01856476632,0.01411929302,31.48509839,0.01949480865,0.008776817099,122.1170662,0.01071799155,6
+35,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01683604368,0.01411929302,19.24140717,0.007888442105,0.008776817099,-10.12183556,-0.0008883749949,9
+35,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0170577231,0.01411929302,20.81145335,0.008384318055,0.008776817099,-4.471997531,-0.0003924990447,7
+36,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00298896501,0.0100088372,-70.13674066,0.01984894763,0.0182749939,8.612608785,0.001573953724,8
+36,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01364721376,0.0100088372,36.35164093,0.02350351301,0.0182749939,28.61023724,0.005228519109,8
+36,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003493061065,0.0100088372,-65.10023097,0.01595817192,0.0182749939,-12.67755269,-0.002316821978,8
+36,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004926923751,0.0100088372,-50.77426426,0.01901656558,0.0182749939,4.057849125,0.0007415716829,10
+36,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008228577409,0.0100088372,-17.78687929,0.01759260095,0.0182749939,-3.734025597,-0.0006823929432,7
+36,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009976876486,0.0100088372,-0.3193249462,0.01783035357,0.0182749939,-2.433053233,-0.0004446403308,10
+36,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01123369985,0.0100088372,12.2378117,0.01703918973,0.0182749939,-6.762268577,-0.001235804174,9
+36,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008302895478,0.0100088372,-17.04435478,0.0144043104,0.0182749939,-21.18021774,-0.003870683494,12
+37,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005589183443,0.01266018278,-55.85226896,0.03289643978,0.01175503112,179.849874,0.02114140866,4
+37,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01072100691,0.01266018278,-15.3171238,0.02520866825,0.01175503112,114.4500341,0.01345363713,6
+37,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005237046494,0.01266018278,-58.63372129,0.01925819349,0.01175503112,63.82937053,0.007503162371,6
+37,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004960412211,0.01266018278,-60.81879466,0.02344795935,0.01175503112,99.47169098,0.01169292822,7
+37,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01277723553,0.01266018278,0.9245739342,0.01086912628,0.01175503112,-7.536388725,-0.0008859048419,10
+37,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01162605154,0.01266018278,-8.168375275,0.01878032698,0.01175503112,59.76416216,0.007025295853,5
+37,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01228824088,0.01266018278,-2.937887284,0.01139051688,0.01175503112,-3.100921097,-0.0003645142429,9
+37,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0132717047,0.01266018278,4.830277182,0.01227637771,0.01175503112,4.435093235,0.0005213465842,7
+38,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00509515292,0.01247064977,-59.14284328,0.01509644918,0.01523607508,-0.9164164607,-0.0001396259076,7
+38,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01168649034,0.01247064977,-6.288039873,0.02472127379,0.01523607508,62.25486984,0.009485198711,8
+38,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004747214734,0.01247064977,-61.93289988,0.01616955128,0.01523607508,6.126749803,0.0009334761971,9
+38,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004887674765,0.01247064977,-60.806575,0.01287106389,0.01523607508,-15.52244379,-0.002365011195,10
+38,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01525975423,0.01247064977,22.36534993,0.01270516265,0.01523607508,-16.61131503,-0.002530912431,10
+38,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01609275997,0.01247064977,29.04507998,0.03257473522,0.01523607508,113.800044,0.01733866014,8
+38,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01544463911,0.01247064977,23.84791005,0.01468994338,0.01523607508,-3.584464484,-0.0005461317111,9
+38,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01428700033,0.01247064977,14.56500338,0.01287106389,0.01523607508,-15.52244379,-0.002365011195,10
+39,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.002812860776,0.01117502302,-74.8290382,0.01958894527,0.02284664153,-14.25897218,-0.003257696251,11
+39,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00823650569,0.01117502302,-26.29540292,0.01650765265,0.02284664153,-27.7458237,-0.006338988874,10
+39,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.002857081741,0.01117502302,-74.43332568,0.02005880379,0.02284664153,-12.2023963,-0.00278783773,11
+39,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003268929713,0.01117502302,-70.7478928,0.02177331294,0.02284664153,-4.697970984,-0.001073328583,9
+39,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01341067329,0.01117502302,20.00577776,0.01958894527,0.02284664153,-14.25897218,-0.003257696251,11
+39,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01639261922,0.01117502302,46.6898027,0.02202531088,0.02284664153,-3.594973243,-0.0008213306481,8
+39,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01153811956,0.01117502302,3.249179347,0.02180509295,0.02284664153,-4.558869533,-0.001041548574,12
+39,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01166353769,0.01117502302,4.371486923,0.02466118472,0.02284664153,7.9422754,0.001814543195,7
+40,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003913632279,0.007107425038,-44.93600343,0.01477407015,0.01374191498,7.510999533,0.001032155165,6
+40,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0106201543,0.007107425038,49.42337405,0.01721330653,0.01374191498,25.2613377,0.003471391544,7
+40,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003810982936,0.007107425038,-46.38025845,0.01461208811,0.01374191498,6.33225523,0.0008701731302,9
+40,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0035432117,0.007107425038,-50.14774435,0.0148142167,0.01374191498,7.803146225,0.001072301718,7
+40,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007356641666,0.007107425038,3.506426402,0.01337666506,0.01374191498,-2.657925919,-0.000365249928,8
+40,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007090363521,0.007107425038,-0.2400520147,0.02068719282,0.01374191498,50.54082964,0.006945277832,9
+40,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008257999534,0.007107425038,16.18834514,0.01246699366,0.01374191498,-9.277610303,-0.001274921322,10
+40,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008548745677,0.007107425038,20.27908323,0.01436483533,0.01374191498,4.532995226,0.0006229203476,8
+41,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Random Forest,0.003263153406,0.01262568568,-74.15464404,0.01646424127,0.02041441456,-19.34992198,-0.003950173294,8
+41,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Random Forest,0.01133344292,0.01262568568,-10.23503034,0.01328194926,0.02041441456,-34.93837788,-0.0071324653,8
+41,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Random Forest,0.003514987647,0.01262568568,-72.16002571,0.01099564457,0.02041441456,-46.13784031,-0.009418769994,9
+41,augment_then_split,smogn_sensitivity,Support Vector Regression,Random Forest,0.006224142064,0.01262568568,-50.70254225,0.01851737457,0.02041441456,-9.292649488,-0.001897039988,7
+41,split_then_augment,constrained_random_interpolation,Random Forest,Random Forest,0.01358520488,0.01262568568,7.599739328,0.01929789866,0.02041441456,-5.469252604,-0.0011165159,14
+41,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Random Forest,0.01398306926,0.01262568568,10.75096921,0.01258530999,0.02041441456,-38.35086501,-0.00782910457,9
+41,split_then_augment,midpoint_interpolation,Random Forest,Random Forest,0.01203988738,0.01262568568,-4.639734545,0.01896720334,0.02041441456,-7.089163472,-0.001447211222,13
+41,split_then_augment,smogn_sensitivity,Decision Tree,Random Forest,0.01337060561,0.01262568568,5.900035443,0.01720188724,0.02041441456,-15.73656355,-0.003212527316,11
+42,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005186227391,0.01152403644,-54.9964336,0.007872844684,0.006757728919,16.50133911,0.001115115765,7
+42,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.008306107333,0.01152403644,-27.92362835,0.01047064746,0.006757728919,54.94328917,0.003712918542,8
+42,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004467076889,0.01152403644,-61.23687293,0.007477508309,0.006757728919,10.65120248,0.0007197793907,7
+42,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003839328204,0.01152403644,-66.68417161,0.009059969508,0.006757728919,34.06825898,0.002302240589,8
+42,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01221121517,0.01152403644,5.963003793,0.006602172628,0.006757728919,-2.301901909,-0.0001555562911,10
+42,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01405465306,0.01152403644,21.95946388,0.01047064746,0.006757728919,54.94328917,0.003712918542,8
+42,split_then_augment,midpoint_interpolation,K-Nearest Neighbors,Multi-Layer Perceptron,0.01182253265,0.01152403644,2.590205364,0.03124814251,0.006757728919,362.4059782,0.02449041359,5
+42,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009564753542,0.01152403644,-17.00170689,0.009059969508,0.006757728919,34.06825898,0.002302240589,8
+43,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005803894556,0.01077991991,-46.16013287,0.01940583789,0.0168121824,15.42723858,0.002593655481,7
+43,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01135291081,0.01077991991,5.315353962,0.01990722848,0.0168121824,18.40954378,0.003095046074,7
+43,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005191050153,0.01077991991,-51.84518812,0.01680431271,0.0168121824,-0.04680944932,-7.869698061e-06,6
+43,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00678352471,0.01077991991,-37.07258712,0.01970932368,0.0168121824,17.23239263,0.002897141274,5
+43,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01400827075,0.01077991991,29.94781842,0.01778181152,0.0168121824,5.767419702,0.0009696291143,9
+43,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009908576634,0.01077991991,-8.083021797,0.01715936242,0.0168121824,2.065050282,0.0003471800114,8
+43,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01418897682,0.01077991991,31.6241395,0.01811987678,0.0168121824,7.778254773,0.001307694378,7
+43,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01197648149,0.01077991991,11.09991159,0.01824273857,0.0168121824,8.509045024,0.00143055617,11
+44,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004901365526,0.01125058217,-56.43456088,0.008626697792,0.009464691274,-8.85389135,-0.0008379934818,8
+44,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01021737894,0.01125058217,-9.183553477,0.01443551225,0.009464691274,52.51963146,0.004970820977,3
+44,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005120290143,0.01125058217,-54.48866498,0.009646233615,0.009464691274,1.918101032,0.0001815423418,6
+44,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00463664793,0.01125058217,-58.78748442,0.01127661748,0.009464691274,19.14406031,0.001811926207,6
+44,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0110865773,0.01125058217,-1.457745631,0.008815885026,0.009464691274,-6.855017551,-0.0006488062472,10
+44,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01550154275,0.01125058217,37.78436098,0.01283074741,0.009464691274,35.56435216,0.003366056138,7
+44,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01264746512,0.01125058217,12.41609482,0.009246670033,0.009464691274,-2.30352195,-0.000218021241,7
+44,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01102690568,0.01125058217,-1.988132584,0.009179421873,0.009464691274,-3.0140381,-0.0002852694008,11
+45,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004689108776,0.0131170977,-64.25193375,0.03196260731,0.03960402521,-19.29454862,-0.007641417905,13
+45,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009762161555,0.0131170977,-25.57681754,0.03980998382,0.03960402521,0.5200446392,0.0002059586079,8
+45,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004830842969,0.0131170977,-63.17140362,0.038159504,0.03960402521,-3.647410086,-0.001444521206,12
+45,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004333765659,0.0131170977,-66.96094092,0.02575410546,0.03960402521,-34.97099014,-0.01384991975,13
+45,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01133797565,0.0131170977,-13.56338186,0.04090507935,0.03960402521,3.285156327,0.001301054146,12
+45,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01125186073,0.0131170977,-14.21989081,0.02456725913,0.03960402521,-37.96777222,-0.01503676608,9
+45,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01138019451,0.0131170977,-13.24152057,0.03308126419,0.03960402521,-16.46994462,-0.006522761014,12
+45,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01285775473,0.0131170977,-1.977136833,0.03299219472,0.03960402521,-16.69484467,-0.006611830492,12
+46,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004022178086,0.01475167211,-72.73408698,0.01929195602,0.01876377095,2.81491962,0.0005281850709,8
+46,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.009153811053,0.01475167211,-37.94729855,0.02528768251,0.01876377095,34.76865912,0.006523911564,7
+46,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004373474891,0.01475167211,-70.35268369,0.01551358158,0.01876377095,-17.32162143,-0.003250189365,10
+46,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003501098223,0.01475167211,-76.26643138,0.01805309501,0.01876377095,-3.787489955,-0.0007106759347,12
+46,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01687221956,0.01475167211,14.37496329,0.01731713779,0.01876377095,-7.709714448,-0.001446633149,11
+46,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01598611855,0.01475167211,8.368179762,0.02361873708,0.01876377095,25.87414941,0.004854966136,6
+46,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01691982718,0.01475167211,14.69769023,0.01305848107,0.01876377095,-30.40588107,-0.005705289874,12
+46,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01696193088,0.01475167211,14.98310668,0.01886175894,0.01876377095,0.5222190692,9.798799074e-05,8
+47,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.006334189916,0.01371992324,-53.83217672,0.01847101739,0.01143666208,61.50706614,0.007034355315,6
+47,augment_then_split,empirically_calibrated_noise,K-Nearest Neighbors,Multi-Layer Perceptron,0.01112082887,0.01371992324,-18.9439425,0.03376960635,0.01143666208,195.2750209,0.02233294427,3
+47,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.005553034694,0.01371992324,-59.52575975,0.01464125248,0.01143666208,28.02032951,0.003204590402,9
+47,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00600253739,0.01371992324,-56.2494827,0.01397896384,0.01143666208,22.22940349,0.002542301765,9
+47,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01327487737,0.01371992324,-3.243792711,0.01310530239,0.01143666208,14.59027379,0.001668640314,10
+47,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01555484346,0.01371992324,13.37412891,0.01328079726,0.01143666208,16.12476759,0.001844135182,9
+47,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01357158158,0.01371992324,-1.081213484,0.01342823255,0.01143666208,17.41391375,0.001991570474,7
+47,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01423069277,0.01371992324,3.722830814,0.01451758852,0.01143666208,26.93903534,0.003080926443,7
+48,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Random Forest,0.005817147915,0.01625447874,-64.21203037,0.01087614662,0.03948992589,-72.45842737,-0.02861377927,12
+48,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Random Forest,0.01271360539,0.01625447874,-21.78398586,0.01100363833,0.03948992589,-72.13558121,-0.02848628755,13
+48,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Random Forest,0.006104390364,0.01625447874,-62.44487158,0.0184300592,0.03948992589,-53.32971945,-0.02105986669,13
+48,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Random Forest,0.005026600528,0.01625447874,-69.0755969,0.01112701718,0.03948992589,-71.82315001,-0.02836290871,11
+48,split_then_augment,constrained_random_interpolation,Random Forest,Random Forest,0.01459478639,0.01625447874,-10.21067717,0.02677837473,0.03948992589,-32.18935177,-0.01271155116,12
+48,split_then_augment,empirically_calibrated_noise,Random Forest,Random Forest,0.0136474393,0.01625447874,-16.03889907,0.03132213137,0.03948992589,-20.68323588,-0.008167794514,9
+48,split_then_augment,midpoint_interpolation,Random Forest,Random Forest,0.01513675164,0.01625447874,-6.876425371,0.02756940706,0.03948992589,-30.1862274,-0.01192051883,12
+48,split_then_augment,smogn_sensitivity,Random Forest,Random Forest,0.01760095845,0.01625447874,8.283745862,0.03400875334,0.03948992589,-13.87992615,-0.00548117255,10
+49,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.007519785171,0.01441829526,-47.84553211,0.01485624553,0.01614781377,-7.99840931,-0.001291568238,7
+49,augment_then_split,empirically_calibrated_noise,Random Forest,Multi-Layer Perceptron,0.009717007143,0.01441829526,-32.60640757,0.02323400034,0.01614781377,43.88325671,0.007086186574,7
+49,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.00793180098,0.01441829526,-44.9879418,0.0101714982,0.01614781377,-37.01006003,-0.005976315564,11
+49,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004533896028,0.01441829526,-68.55456248,0.01276886488,0.01614781377,-20.92511679,-0.003378948892,7
+49,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01328178754,0.01441829526,-7.8824001,0.01053354188,0.01614781377,-34.76799999,-0.005614271891,9
+49,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01673451379,0.01441829526,16.06444096,0.01777583891,0.01614781377,10.08201583,0.001628025148,7
+49,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01310227184,0.01441829526,-9.127455058,0.007266225452,0.01614781377,-55.00180052,-0.008881588315,9
+49,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01564466936,0.01441829526,8.505680303,0.01276886488,0.01614781377,-20.92511679,-0.003378948892,7
+50,augment_then_split,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004056476597,0.01083628756,-62.56580887,0.01081239077,0.01565827226,-30.94774065,-0.004845881492,11
+50,augment_then_split,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01039211041,0.01083628756,-4.098978986,0.02102432756,0.01565827226,34.26977901,0.005366055304,8
+50,augment_then_split,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.004415378519,0.01083628756,-59.25377123,0.007508008222,0.01565827226,-52.05085148,-0.008150264037,11
+50,augment_then_split,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.003919728037,0.01083628756,-63.82775914,0.009852312342,0.01565827226,-37.07918614,-0.005805959917,12
+50,split_then_augment,constrained_random_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01065143061,0.01083628756,-1.705906649,0.006699035283,0.01565827226,-57.21727677,-0.008959236975,13
+50,split_then_augment,empirically_calibrated_noise,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01268342382,0.01083628756,17.04584019,0.01150158565,0.01565827226,-26.54626603,-0.00415668661,8
+50,split_then_augment,midpoint_interpolation,Multi-Layer Perceptron,Multi-Layer Perceptron,0.01045201728,0.01083628756,-3.546143251,0.01658010799,0.01565827226,5.887212297,0.0009218357337,11
+50,split_then_augment,smogn_sensitivity,Multi-Layer Perceptron,Multi-Layer Perceptron,0.0118476475,0.01083628756,9.333085103,0.009852312342,0.01565827226,-37.07918614,-0.005805959917,12

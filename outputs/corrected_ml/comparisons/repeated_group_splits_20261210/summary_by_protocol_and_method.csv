@@ -1,0 +1,13 @@
+Protocol,Method,Repetitions,Validation_Change_pct_median,Validation_Change_pct_p5,Validation_Change_pct_p95,Test_Change_pct_median,Test_Change_pct_p5,Test_Change_pct_p95,Share_Test_Better_than_RealOnly,Share_Validation_Better_than_RealOnly,Median_Mean_SE_Difference
+augment_then_split,constrained_random_interpolation,50,-57.1665,-75.512,-10.6537,1.77987,-53.8631,91.4641,0.44,0.96,0.000109338
+augment_then_split,ctgan_exploratory,10,3370.22,2065.25,7508.3,1399.65,392.021,3472.54,0,0,0.196623
+augment_then_split,empirically_calibrated_noise,50,-7.7358,-39.9393,101.901,27.8969,-46.3491,206.839,0.26,0.56,0.00349176
+augment_then_split,gan_exploratory,10,2118.59,1515.52,5529.29,3165,1516.67,5275.4,0,0,0.442054
+augment_then_split,midpoint_interpolation,50,-58.8538,-75.3936,-6.02042,5.18231,-50.266,66.2313,0.42,0.96,0.000465582
+augment_then_split,smogn_sensitivity,50,-56.1683,-75.2682,-15.9419,0.0325197,-38.8695,120.679,0.5,0.96,7.4044e-06
+split_then_augment,constrained_random_interpolation,50,3.85789,-17.3933,34.3017,-2.32833,-47.1151,104.972,0.54,0.42,-0.000260403
+split_then_augment,ctgan_exploratory,10,566.211,222.137,2237.54,953.094,68.8943,2024.17,0,0,0.100739
+split_then_augment,empirically_calibrated_noise,50,16.2399,-15.2203,61.3574,16.246,-38.3775,180.192,0.32,0.22,0.00189167
+split_then_augment,gan_exploratory,10,685.974,191.591,1381.16,3112.82,776.96,7365.87,0,0,0.399798
+split_then_augment,midpoint_interpolation,50,2.61674,-24.8073,34.8285,2.82593,-35.3429,152.565,0.5,0.46,0.000292237
+split_then_augment,smogn_sensitivity,50,7.5168,-17.6021,26.3398,0.431369,-36.4168,178.383,0.46,0.32,7.53293e-05

@@ -1,0 +1,36 @@
+{
+  "selected_ml_model": "Random Forest",
+  "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+  "test_used_for_selection": false,
+  "validation_independence_warning": "Real-only reference contains no augmentation contamination.",
+  "selected_validation_metrics": {
+    "N": 31,
+    "MSE": 0.014355847345242178,
+    "RMSE": 0.1198158893688236,
+    "MAE": 0.09635438902300743,
+    "R2": 0.9518868337212187,
+    "Mean_Error": -0.019943639855806945,
+    "Negative_Predictions": 0,
+    "RealOnly_N": 31,
+    "RealOnly_MSE": 0.014355847345242166,
+    "RealOnly_RMSE": 0.11981588936882356,
+    "RealOnly_MAE": 0.0963543890230074,
+    "RealOnly_R2": 0.9518868337212187,
+    "SyntheticOnly_N": 0,
+    "SyntheticOnly_MSE": NaN,
+    "SyntheticOnly_RMSE": NaN,
+    "SyntheticOnly_MAE": NaN,
+    "SyntheticOnly_R2": NaN,
+    "Data_Origin": "Original real only"
+  },
+  "selected_test_metrics": {
+    "N": 18,
+    "MSE": 0.02462238630386977,
+    "RMSE": 0.156915220115417,
+    "MAE": 0.12912280602659626,
+    "R2": 0.9347857993750199,
+    "Mean_Error": 0.005934479946995456,
+    "Negative_Predictions": 0,
+    "Data_Origin": "Original real only"
+  }
+}

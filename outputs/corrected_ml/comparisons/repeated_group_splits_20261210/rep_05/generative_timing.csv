@@ -1,0 +1,5 @@
+Protocol,Method,Convergence_Warnings,generation_seconds,generator_cache,strategy_seconds
+split_then_augment,gan_exploratory,0,5.2716695,generated|generated,23.3387054
+split_then_augment,ctgan_exploratory,3,11.4672824,generated|generated,36.1547814
+augment_then_split,gan_exploratory,1,2.8552793,generated,26.5607953
+augment_then_split,ctgan_exploratory,2,5.4867108,generated,30.8901689

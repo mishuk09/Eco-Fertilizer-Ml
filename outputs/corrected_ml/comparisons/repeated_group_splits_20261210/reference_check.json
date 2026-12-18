@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "required_checks": 90,
+  "required_matches": 90,
+  "other_checks": 0,
+  "other_matches": 0,
+  "strict_all_models": true,
+  "note": "All five models must match (published scikit-learn version).",
+  "python": "3.14.6",
+  "scikit-learn": "1.9.0",
+  "numpy": "2.5.1",
+  "pandas": "2.3.3"
+}

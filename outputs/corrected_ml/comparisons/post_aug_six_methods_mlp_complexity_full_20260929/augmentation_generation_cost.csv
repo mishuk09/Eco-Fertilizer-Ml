@@ -1,0 +1,7 @@
+Strategy,Augmentation_Method,Methodological_Role,Input_Real_Rows,Predictor_Features,Joint_Dimensions_Including_Target,Synthetic_Rows_Generated,Generation_Seconds,Generation_Cache_Status,GAN_Epochs,CTGAN_Epochs
+midpoint_interpolation,within-stratum-midpoint-interpolation,Principal augmentation analysis,157,3,4,84,0.021041200030595064,not_applicable,,
+constrained_random_interpolation,constrained-random-interpolation,Principal augmentation analysis,157,3,4,84,0.025350900134071708,not_applicable,,
+empirically_calibrated_noise,empirically-calibrated-noise,Secondary control,157,3,4,157,0.02761430013924837,not_applicable,,
+smogn_sensitivity,smogn-sensitivity,Rare-target sensitivity analysis,157,3,4,157,0.07037200010381639,not_applicable,,
+gan_exploratory,gan-exploratory,Exploratory generative analysis,157,3,4,157,0.019314799923449755,disk_hit,300,
+ctgan_exploratory,ctgan-exploratory,Exploratory generative analysis,157,3,4,157,6.380010999972001,disk_hit,,300

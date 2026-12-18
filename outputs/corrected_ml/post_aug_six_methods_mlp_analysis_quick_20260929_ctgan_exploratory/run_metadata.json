@@ -1,0 +1,188 @@
+{
+  "created_utc": "2026-09-29T00:13:07.499955+00:00",
+  "configuration": {
+    "input_path": "C:\\Users\\shahr\\.codex\\.chatgpt-projects\\post-augmentation-split-comparison\\sources\\data.xls",
+    "output_root": "C:\\Users\\shahr\\.codex\\.chatgpt-projects\\post-augmentation-split-comparison\\outputs\\corrected_ml",
+    "run_name": "post_aug_six_methods_mlp_analysis_quick_20260929_ctgan_exploratory",
+    "pressure_input_unit": "Pa",
+    "pressure_unit_confirmed": true,
+    "expected_source_rows": 238,
+    "duplicate_policy": "drop-exact",
+    "grouping_basis": "condition",
+    "run_id_map": null,
+    "holdout_rows": 18,
+    "validation_rows": 31,
+    "post_augmentation_validation_fraction": 0.2,
+    "random_state": 42,
+    "n_jobs": -1,
+    "permutation_repeats": 100,
+    "temperature_grid_points": 101,
+    "augmentation_enabled": true,
+    "augmentation_method": "ctgan-exploratory",
+    "synthetic_ratio": 1.0,
+    "replicate_structure_confirmed": true,
+    "measurement_variability_confirmed": true,
+    "smogn_rare_response_objective_confirmed": true,
+    "generative_model_sensitivity_confirmed": true,
+    "gan_epochs": 20,
+    "ctgan_epochs": 5,
+    "quick": true,
+    "with_shap": false
+  },
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.5.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "joblib": "1.6.0"
+  },
+  "data_quality_summary": {
+    "input_file": "C:\\Users\\shahr\\.codex\\.chatgpt-projects\\post-augmentation-split-comparison\\sources\\data.xls",
+    "input_sha256": "d8b48aad0ce70105ce1f4dc8eb0db8407c91fdf1041bf977985a143df2e89a7a",
+    "input_bytes": 43520,
+    "input_rows": 238,
+    "expected_source_rows": 238,
+    "input_columns_used": [
+      "Temperature_C",
+      "Feed_Rate_rpm",
+      "Pressure_raw",
+      "Ammonia_ppm",
+      "Published_PSO_ppm"
+    ],
+    "pressure_input_unit_requested": "Pa",
+    "pressure_input_unit_applied": "Pa",
+    "pressure_unit_confirmed": true,
+    "pressure_output_unit": "kPa",
+    "missing_required_values": {
+      "Temperature_C": 0,
+      "Feed_Rate_rpm": 0,
+      "Pressure_kPa": 0,
+      "Ammonia_ppm": 0
+    },
+    "exact_duplicate_rows_beyond_first": 63,
+    "exact_duplicate_groups": 61,
+    "rows_participating_in_duplicate_groups": 124,
+    "unique_complete_observations": 175,
+    "unique_input_conditions": 161,
+    "adjacent_duplicate_block": {
+      "first_source_row_start": 1,
+      "first_source_row_end": 40,
+      "second_source_row_start": 41,
+      "second_source_row_end": 80,
+      "block_length": 40
+    },
+    "feed_levels": [
+      4,
+      6
+    ],
+    "pressure_levels_kPa": [
+      200.0,
+      400.0,
+      600.0
+    ],
+    "missing_feed_pressure_pairs": [
+      {
+        "Feed_Rate_rpm": 4,
+        "Pressure_kPa": 200.0
+      }
+    ],
+    "ranges": {
+      "Temperature_C": {
+        "min": 40.0,
+        "max": 94.0
+      },
+      "Feed_Rate_rpm": {
+        "min": 4.0,
+        "max": 6.0
+      },
+      "Pressure_kPa": {
+        "min": 200.0,
+        "max": 600.0
+      },
+      "Ammonia_ppm": {
+        "min": 0.0,
+        "max": 2.6
+      }
+    },
+    "published_pso_available_rows": 238,
+    "grouping_basis": "Condition_ID",
+    "verified_run_id_available": false,
+    "data_origin_counts": {
+      "Original": 238
+    },
+    "duplicate_policy": "drop-exact",
+    "rows_removed_by_strict_deduplication": 63,
+    "analysis_rows": 175
+  },
+  "model_selection_summary": {
+    "selected_ml_model": "K-Nearest Neighbors",
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "test_used_for_selection": false,
+    "validation_independence_warning": "Augmentation was fitted before validation splitting; the validation metric is potentially contaminated.",
+    "selected_validation_metrics": {
+      "N": 63,
+      "MSE": 0.3916703035111531,
+      "RMSE": 0.625835684114571,
+      "MAE": 0.5098596945158461,
+      "R2": 0.3154112677405835,
+      "Mean_Error": 0.04381899176343601,
+      "Negative_Predictions": 0,
+      "RealOnly_N": 35,
+      "RealOnly_MSE": 0.1889006953447011,
+      "RealOnly_RMSE": 0.43462707617531277,
+      "RealOnly_MAE": 0.35469011237029824,
+      "RealOnly_R2": 0.5514221847065892,
+      "SyntheticOnly_N": 28,
+      "SyntheticOnly_MSE": 0.6451323137192183,
+      "SyntheticOnly_RMSE": 0.8032012909098306,
+      "SyntheticOnly_MAE": 0.7038216721977809,
+      "SyntheticOnly_R2": -0.2642155838668381,
+      "Data_Origin": "Mixed original and synthetic"
+    },
+    "selected_test_metrics": {
+      "N": 18,
+      "MSE": 0.18178316918420806,
+      "RMSE": 0.42636037478195377,
+      "MAE": 0.3244154494208027,
+      "R2": 0.5185339097875957,
+      "Mean_Error": -0.2548371154371693,
+      "Negative_Predictions": 0,
+      "Data_Origin": "Original real only"
+    }
+  },
+  "augmentation_summary": {
+    "enabled": true,
+    "method": "ctgan-exploratory",
+    "synthetic_rows_generated": 157,
+    "training_data_origin": "Post-augmentation mixture of original and synthetic rows",
+    "validation_data_origin": "Mixed original and synthetic",
+    "test_data_origin": "Original real only",
+    "status": "Post-augmentation-split methodological sensitivity branch",
+    "split_order": "locked real test first; augmentation second; training-validation split third",
+    "real_development_rows_augmented": 157,
+    "augmentation_generation_seconds": 6.378973100101575,
+    "augmentation_generation_cache_status": "disk_hit",
+    "augmentation_input_rows": 157,
+    "augmentation_predictor_features": 3,
+    "augmentation_joint_dimensions_including_target": 4,
+    "post_augmentation_pool_rows": 314,
+    "post_augmentation_training_rows": 251,
+    "post_augmentation_validation_rows": 63,
+    "test_rows": 18,
+    "scientific_status": "Methodological sensitivity experiment; not primary evidence"
+  },
+  "methodological_notes": [
+    "The locked 18-row real test partition is created before augmentation.",
+    "Augmentation is fitted to all 157 real development rows before a shuffled 80/20 training-validation split.",
+    "Post-augmentation validation may contain synthetic observations and parent-related leakage; it is sensitivity evidence only.",
+    "The locked 18-row test partition is excluded from all model selection.",
+    "Scaling is fitted inside model pipelines on active training data only.",
+    "Test observations are original experimental data; augmented-strategy validation partitions are mixed.",
+    "Only the published best RSM-PSO MSE is retained as a descriptive historical reference after evaluation of the five ML models.",
+    "No negative prediction is silently clipped.",
+    "Operating-condition interpretation is predictive rather than causal."
+  ]
+}

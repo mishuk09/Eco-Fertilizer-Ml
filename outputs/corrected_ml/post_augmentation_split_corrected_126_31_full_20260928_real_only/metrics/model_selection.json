@@ -1,0 +1,36 @@
+{
+  "selected_ml_model": "Multi-Layer Perceptron",
+  "selection_basis": "lowest MSE on the fixed group-disjoint real validation partition",
+  "test_used_for_selection": false,
+  "validation_independence_warning": "Real-only reference contains no augmentation contamination.",
+  "selected_validation_metrics": {
+    "N": 31,
+    "MSE": 0.014133878680782065,
+    "RMSE": 0.11888599026286514,
+    "MAE": 0.09805808233138791,
+    "R2": 0.9526307546480032,
+    "Mean_Error": -0.013512142688268131,
+    "Negative_Predictions": 0,
+    "RealOnly_N": 31,
+    "RealOnly_MSE": 0.014133878680782065,
+    "RealOnly_RMSE": 0.11888599026286514,
+    "RealOnly_MAE": 0.09805808233138791,
+    "RealOnly_R2": 0.9526307546480032,
+    "SyntheticOnly_N": 0,
+    "SyntheticOnly_MSE": NaN,
+    "SyntheticOnly_RMSE": NaN,
+    "SyntheticOnly_MAE": NaN,
+    "SyntheticOnly_R2": NaN,
+    "Data_Origin": "Original real only"
+  },
+  "selected_test_metrics": {
+    "N": 18,
+    "MSE": 0.018823172358592086,
+    "RMSE": 0.13719756688291554,
+    "MAE": 0.11484549918016958,
+    "R2": 0.9501454439288496,
+    "Mean_Error": 0.03322601036789213,
+    "Negative_Predictions": 0,
+    "Data_Origin": "Original real only"
+  }
+}

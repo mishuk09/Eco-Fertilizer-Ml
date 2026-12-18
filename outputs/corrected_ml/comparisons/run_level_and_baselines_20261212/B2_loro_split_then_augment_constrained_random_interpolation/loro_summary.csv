@@ -1,0 +1,7 @@
+Strategy,Model,N,LORO_MSE,LORO_RMSE,LORO_MAE,LORO_R2,Run_MSE_Min,Run_MSE_Max,Negative_Predictions,Candidates,Convergence_Warnings,Seconds,Selected_Models
+split_then_augment:constrained_random_interpolation,Random Forest,175,0.033523166,0.18309332,0.14853362,0.91906454,0.022042638,0.038539974,0,36,0,372.8,
+split_then_augment:constrained_random_interpolation,K-Nearest Neighbors,175,0.049735041,0.22301354,0.18425856,0.87992397,0.041034116,0.057549419,0,20,0,2.4,
+split_then_augment:constrained_random_interpolation,Decision Tree,175,0.037904527,0.19469085,0.155492,0.90848655,0.029791186,0.043886878,0,36,0,3.5,
+split_then_augment:constrained_random_interpolation,Support Vector Regression,175,0.35027967,0.5918443,0.43852622,0.15431471,0.063743112,1.2431504,1,48,0,9.1,
+split_then_augment:constrained_random_interpolation,Multi-Layer Perceptron,175,0.85102114,0.92250807,0.69579229,-1.0546327,0.066182631,2.3124511,9,9,0,130.1,
+split_then_augment:constrained_random_interpolation,Selected (per fold),175,0.033523166,0.18309332,0.14853362,0.91906454,,,,,,,R1_6rpm_200kPa:Random Forest|R2_4rpm_400kPa:Random Forest|R3_6rpm_400kPa:Random Forest|R4_4rpm_600kPa:Random Forest|R5_6rpm_600kPa:Random Forest

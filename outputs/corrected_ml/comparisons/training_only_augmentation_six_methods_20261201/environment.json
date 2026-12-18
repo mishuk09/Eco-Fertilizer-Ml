@@ -1,0 +1,8 @@
+{
+  "scikit-learn": "1.9.0",
+  "numpy": "2.5.1",
+  "real_only_reference_model": "Multi-Layer Perceptron",
+  "real_only_reference_validation_MSE": 0.014133878680782065,
+  "real_only_reference_test_MSE": 0.018823172358592086,
+  "matches_published_real_only_MLP": true
+}

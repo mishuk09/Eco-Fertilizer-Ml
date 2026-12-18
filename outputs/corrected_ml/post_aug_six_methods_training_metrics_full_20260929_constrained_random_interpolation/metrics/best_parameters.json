@@ -1,0 +1,184 @@
+{
+  "Random Forest": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__max_depth": null,
+      "model__max_features": "sqrt",
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 500
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 192,
+      "MSE": 0.0014796183501013232,
+      "RMSE": 0.038465807545160456,
+      "MAE": 0.02804395004997715,
+      "R2": 0.9965302953826796,
+      "Mean_Error": 0.002757463149029585,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 49,
+      "MSE": 0.007415180491175811,
+      "RMSE": 0.08611144227787508,
+      "MAE": 0.06480989401982697,
+      "R2": 0.9802048252120458,
+      "Mean_Error": -0.02431321989284684,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 241,
+      "MSE": 0.001314348584806977,
+      "RMSE": 0.03625394578259002,
+      "MAE": 0.02594618307934652,
+      "R2": 0.9968475437061955,
+      "Mean_Error": -0.0005267172295307167,
+      "Negative_Predictions": 0
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "K-Nearest Neighbors": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__n_neighbors": 3,
+      "model__p": 1,
+      "model__weights": "distance"
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 192,
+      "MSE": 0.00023437499999999988,
+      "RMSE": 0.015309310892394859,
+      "MAE": 0.0036458333333333325,
+      "R2": 0.9994503906905259,
+      "Mean_Error": -1.734723475976807e-18,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 49,
+      "MSE": 0.00879819216722604,
+      "RMSE": 0.09379867892047329,
+      "MAE": 0.07011591833278374,
+      "R2": 0.9765128101769736,
+      "Mean_Error": -0.02384443389189196,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 241,
+      "MSE": 0.000539419087136929,
+      "RMSE": 0.023225397459180952,
+      "MAE": 0.006639004149377591,
+      "R2": 0.9987062069256971,
+      "Mean_Error": -1.3820203626039292e-18,
+      "Negative_Predictions": 0
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Decision Tree": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 5
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 192,
+      "MSE": 0.00424730185732682,
+      "RMSE": 0.06517132695692808,
+      "MAE": 0.049012134368731086,
+      "R2": 0.9900400783320162,
+      "Mean_Error": 1.1564823173178714e-17,
+      "Negative_Predictions": 0
+    },
+    "selected_validation_metrics": {
+      "N": 49,
+      "MSE": 0.01582853589850264,
+      "RMSE": 0.12581150940395971,
+      "MAE": 0.10115143938840158,
+      "R2": 0.9577449753082701,
+      "Mean_Error": -0.005582785812069069,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 241,
+      "MSE": 0.004598619289671436,
+      "RMSE": 0.06781312033575387,
+      "MAE": 0.04908704129314027,
+      "R2": 0.9889702423770145,
+      "Mean_Error": 1.5662897442844532e-17,
+      "Negative_Predictions": 0
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Support Vector Regression": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__C": 100.0,
+      "model__epsilon": 0.01,
+      "model__gamma": 1.0
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 192,
+      "MSE": 0.005961865933088316,
+      "RMSE": 0.07721312021339584,
+      "MAE": 0.05224349760897331,
+      "R2": 0.9860194260537082,
+      "Mean_Error": 0.00018485303120010024,
+      "Negative_Predictions": 2
+    },
+    "selected_validation_metrics": {
+      "N": 49,
+      "MSE": 0.006008979595910388,
+      "RMSE": 0.07751760829586003,
+      "MAE": 0.06024784767773786,
+      "R2": 0.9839587449638147,
+      "Mean_Error": 0.0043291595543287695,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 241,
+      "MSE": 0.0056870558110454095,
+      "RMSE": 0.07541257064339744,
+      "MAE": 0.05249082714127456,
+      "R2": 0.9863596346570572,
+      "Mean_Error": -0.0031758542477950545,
+      "Negative_Predictions": 2
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  },
+  "Multi-Layer Perceptron": {
+    "selection_basis": "lowest MSE on the post-augmentation validation partition",
+    "selected_parameters": {
+      "model__alpha": 0.001,
+      "model__hidden_layer_sizes": [
+        50
+      ]
+    },
+    "selected_training_metrics_diagnostic_only": {
+      "N": 192,
+      "MSE": 0.0013667001295633175,
+      "RMSE": 0.036968907605761325,
+      "MAE": 0.026903558023979552,
+      "R2": 0.9967950885782718,
+      "Mean_Error": -5.504650296419951e-05,
+      "Negative_Predictions": 2
+    },
+    "selected_validation_metrics": {
+      "N": 49,
+      "MSE": 0.004819431128790543,
+      "RMSE": 0.0694221227620601,
+      "MAE": 0.05008514772360261,
+      "R2": 0.9871343008189153,
+      "Mean_Error": -0.007824633751537495,
+      "Negative_Predictions": 0
+    },
+    "final_refit_training_metrics_diagnostic_only": {
+      "N": 241,
+      "MSE": 0.0021338983814106777,
+      "RMSE": 0.04619413795505527,
+      "MAE": 0.03182448340857344,
+      "R2": 0.9948818589980032,
+      "Mean_Error": -4.405724960229049e-05,
+      "Negative_Predictions": 4
+    },
+    "warning": "Validation is not independent when augmentation precedes splitting."
+  }
+}

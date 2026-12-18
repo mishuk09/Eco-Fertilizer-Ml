@@ -1,0 +1,4 @@
+Check,Rows,MSE,Expected
+"Published PSO predictions, all source rows (in-sample)",238,0.097271933,0.09727
+"Quadratic OLS refit, all source rows (in-sample)",238,0.066087574,<= published PSO value
+"Quadratic OLS refit, deduplicated rows (in-sample)",175,0.065893958,

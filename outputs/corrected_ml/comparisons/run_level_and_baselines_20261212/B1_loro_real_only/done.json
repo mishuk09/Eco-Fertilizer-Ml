@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "quick_test": false,
+  "run_sizes": {
+    "R1_6rpm_200kPa": 39,
+    "R2_4rpm_400kPa": 36,
+    "R3_6rpm_400kPa": 33,
+    "R4_4rpm_600kPa": 37,
+    "R5_6rpm_600kPa": 30
+  },
+  "seconds": 1259.7,
+  "python": "3.14.6",
+  "numpy": "2.5.1",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.0",
+  "strict_reference_check": true
+}

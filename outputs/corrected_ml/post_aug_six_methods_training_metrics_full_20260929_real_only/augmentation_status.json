@@ -1,0 +1,21 @@
+{
+  "enabled": false,
+  "method": null,
+  "synthetic_rows_generated": 0,
+  "training_data_origin": "Original real only",
+  "validation_data_origin": "Original real only",
+  "test_data_origin": "Original real only",
+  "status": "Post-split real-only reference branch",
+  "split_order": "locked real test first; exact group-disjoint 126/31 development split",
+  "real_development_rows_augmented": 157,
+  "augmentation_generation_seconds": 0.0,
+  "augmentation_generation_cache_status": "not_applicable",
+  "augmentation_input_rows": 157,
+  "augmentation_predictor_features": 3,
+  "augmentation_joint_dimensions_including_target": 4,
+  "post_augmentation_pool_rows": 157,
+  "post_augmentation_training_rows": 126,
+  "post_augmentation_validation_rows": 31,
+  "test_rows": 18,
+  "scientific_status": "Methodological sensitivity experiment; not primary evidence"
+}

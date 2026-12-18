@@ -1,0 +1,6 @@
+Model,Training_Strategy,Real_Development_Rows_Augmented,Synthetic_Rows_Generated_Before_Split,PostAug_Training_Rows,PostAug_Validation_Rows,Validation_Contains_Synthetic,Test_Rows_Real
+Random Forest,Real only,157,0,126,31,False,18
+K-Nearest Neighbors,Real only,157,0,126,31,False,18
+Decision Tree,Real only,157,0,126,31,False,18
+Support Vector Regression,Real only,157,0,126,31,False,18
+Multi-Layer Perceptron,Real only,157,0,126,31,False,18

@@ -1,0 +1,5 @@
+Strategy,Selected_Model,Validation_MSE,Validation_Change_vs_RealOnly_pct,Test_MSE,Test_Change_vs_RealOnly_pct,Mean_SE_difference_vs_RealOnly,Bootstrap95_low,Bootstrap95_high,N_lower_error_of_18,Sign_test_p,Wilcoxon_p
+midpoint_interpolation,Multi-Layer Perceptron,0.0133906,-5.25889,0.0165477,-12.0887,-0.00227548,-0.00756574,0.00299175,11,0.480682,0.228752
+constrained_random_interpolation,Multi-Layer Perceptron,0.0135326,-4.2541,0.017257,-8.32031,-0.00156615,-0.00659563,0.003763,13,0.0962524,0.196388
+empirically_calibrated_noise,Random Forest,0.0158155,11.898,0.027824,47.818,0.00900087,0.00170719,0.017942,6,0.237885,0.0538559
+smogn_sensitivity,Multi-Layer Perceptron,0.0134426,-4.8909,0.0159901,-15.0509,-0.00283305,-0.0104175,0.00603421,8,0.814529,0.550873
